@@ -1,0 +1,2930 @@
+{
+  "nav": {
+    "particulier": "Voor particulieren",
+    "particulier_sub": {
+      "mobilite": "Mobiliteit",
+      "habitation": "Huisverzekering",
+      "famille": "Familie & juridische bescherming",
+      "hospitalisation": "Ziekenhuisverzekering",
+      "epargner": "Sparen & Investeren",
+      "pension": "Pensioen"
+    },
+    "professionnel": "Voor professionals",
+    "professionnel_sub": {
+      "entreprise": "Bedrijf",
+      "personnel": "Personeel",
+      "revenu": "Inkomsten"
+    },
+    "documents": "Documenten",
+    "news": "Nieuws",
+    "jobs": "Vacatures",
+    "client_portal": "Klantportaal",
+    "individuals": "Particulieren",
+    "businesses": "Bedrijven",
+    "growing": "Groeiende bedrijven",
+    "about": "Over ons",
+    "contact": "Contact",
+    "cta": "Gratis consult"
+  },
+  "hero": {
+    "headline": "Verzekering die Brussel begrijpt",
+    "subheading": "Persoonlijk advies van uw lokale verzekeringsexpert",
+    "cta_primary": "Vraag gratis offerte",
+    "cta_secondary": "Ontdek onze aanpak",
+    "eyebrow": "BDTS — Verzekeringsmakelaar"
+  },
+  "paths": {
+    "title": "Hoe kunnen we helpen?",
+    "individuals_title": "Particulieren",
+    "individuals_sub": "Woning, auto, gezin, gezondheid, reis — al uw persoonlijke verzekeringen",
+    "individuals_cta": "Ontdek onze diensten",
+    "businesses_title": "Bedrijven",
+    "businesses_sub": "Van zelfstandigen tot kmo's, wij beschermen uw groei",
+    "businesses_cta": "Bekijk hoe wij helpen",
+    "growing_title": "Groeiende bedrijven",
+    "growing_sub": "Risicobeheer voor ambitieuze Brusselse organisaties",
+    "growing_cta": "Onze aanpak",
+    "eyebrow": "ONZE KLANTEN",
+    "heading": "Uw profiel,\nuw oplossing.",
+    "individuals_eyebrow": "Particulieren",
+    "businesses_eyebrow": "Professionals",
+    "growing_eyebrow": "Groeiende bedrijven"
+  },
+  "why": {
+    "title": "Wat ons onderscheidt",
+    "local_title": "Lokale expertise",
+    "local_body": "Gevestigd in Laken, kennen wij Brussel. Wij begrijpen de lokale marktomstandigheden en het Brusselse bedrijfslandschap.",
+    "personal_title": "Persoonlijke service",
+    "personal_body": "U krijgt een echte persoon. Directe toegang. Geen telefoonmenu's, geen doorverbindingen. Één aanspreekpunt dat uw situatie kent.",
+    "market_title": "Volledige markttoegang",
+    "market_body": "Partner van AG Insurance met toegang tot de volledige Belgische verzekeringsmarkt. De beste oplossing, niet zomaar een oplossing.",
+    "eyebrow": "WAAROM BDTS"
+  },
+  "testimonials": {
+    "title": "Wat onze klanten zeggen",
+    "eyebrow": "KLANTBEOORDELINGEN",
+    "see_all": "Alle beoordelingen →"
+  },
+  "cta_section": {
+    "title": "Klaar om te praten?",
+    "body": "Wij zijn er om te helpen. Gratis consult, geen verplichting.",
+    "button": "Plan een consult",
+    "eyebrow": "GRATIS CONSULTATIE"
+  },
+  "footer": {
+    "tagline": "Uw verzekeringsexpert in Brussel",
+    "address": "Laken, Brussel, België",
+    "hours": "Ma–Vr 8:30–12:30 / 13:30–17:00",
+    "rights": "Alle rechten voorbehouden"
+  },
+  "contact": {
+    "title": "Contacteer ons",
+    "name": "Uw naam",
+    "email": "E-mailadres",
+    "phone": "Telefoonnummer",
+    "message": "Hoe kunnen wij helpen?",
+    "submit": "Bericht versturen",
+    "success": "Bericht verzonden! We nemen binnen 24 uur contact op.",
+    "error": "Er is iets misgegaan. Probeer opnieuw of bel ons rechtstreeks."
+  },
+  "process": {
+    "title": "Hoe wij werken",
+    "subtitle": "Uw pad naar de juiste verzekering",
+    "step1_title": "Gratis consult",
+    "step1_body": "30 minuten. Zonder druk, zonder verplichting. Telefoon, e-mail of kantoorbezoek.",
+    "step2_title": "Analyse",
+    "step2_body": "Wij analyseren uw situatie, identificeren risico's en zoeken de beste opties.",
+    "step3_title": "Voorstel",
+    "step3_body": "Meerdere offertes overzichtelijk vergeleken. Onze aanbeveling zonder druk.",
+    "step4_title": "Uitvoering",
+    "step4_body": "U kiest. Wij regelen het papierwerk. Polis geleverd binnen 48 uur.",
+    "step5_title": "Voortdurende ondersteuning",
+    "step5_body": "Jaarlijkse check-ins, schadeondersteuning, aanpassingen bij levensveranderingen.",
+    "eyebrow": "ONS PROCES"
+  },
+  "about": {
+    "title": "Over BDTS",
+    "subtitle": "Verzekeringsexpertise, Brusselse hart",
+    "story_title": "Ons verhaal",
+    "story_body": "BDTS (BDT Sironval) bedient inwoners en bedrijven in Brussel vanuit onze basis in Laken. Wij combineren diepgaande lokale kennis met toegang tot AG Insurance en de volledige Belgische verzekeringsmarkt.",
+    "what_title": "Wat wij doen",
+    "what_body": "Wij zijn onafhankelijke verzekeringsmakelaars. Wij werken voor u — niet voor één verzekeringsmaatschappij. Wij vergelijken opties en vinden de beste oplossing, dan behartigen wij uw belangen bij schade.",
+    "apropos_title": "Over ons",
+    "apropos_body": "BDTS (BDT Sironval) is uw onafhankelijke verzekeringsmakelaar in Laken, Brussel. Gebouwd op nabijheid, transparantie en lokale expertise begeleiden wij particulieren en bedrijven in elke levensfase. Als vertrouwde AG Insurance-partner vergelijken wij de Belgische markt voor de beste bescherming — en staan wij voor u klaar bij schade.",
+    "phases_title": "Levensfasen",
+    "phase1_title": "Mobiliteit",
+    "phase1_desc": "Auto, motor, fiets — dekking voor al uw verplaatsingen",
+    "phase2_title": "Sparen",
+    "phase2_desc": "Pensioen, investering, toekomst — bouw uw vermogen op",
+    "phase3_title": "Bescherming",
+    "phase3_desc": "Gezondheid, gezin, inkomen — bescherm uw dierbaren",
+    "phase4_title": "Gebouw",
+    "phase4_desc": "Brand, diefstal, ongevallen — bescherm uw woning",
+    "phase5_title": "Reizen",
+    "phase5_desc": "Reisverzekering, annulering, repatriëring — reis zonder zorgen",
+    "phase6_title": "Bedrijf",
+    "phase6_desc": "Werknemers, gebouwen, aansprakelijkheid — dek uw activiteit",
+    "partners_title": "Onze partners",
+    "partners_count": "maatschappijen",
+    "value1": "Persoonlijke service",
+    "value1_desc": "Één vaste adviseur die u kent — geen callcenters, geen doorverwijzingen.",
+    "value2": "Lokale expertise",
+    "value2_desc": "Gevestigd in Laken, kennen wij Brussel, haar risico's en regelgeving door en door.",
+    "value3": "Onafhankelijkheid",
+    "value3_desc": "Wij werken voor u, niet voor een verzekeraar — en vergelijken de hele markt.",
+    "value4": "Responsiviteit",
+    "value4_desc": "Antwoord dezelfde dag, snelle schadehulp en jaarlijkse check-ins."
+  },
+  "appointment": {
+    "title": "Afspraak boeken",
+    "subtitle": "Kies een datum en tijdstip — gratis, zonder verplichting",
+    "select_date_prompt": "← Selecteer een datum om beschikbare tijden te zien",
+    "hours_note": "Kantooruren: ma–vr 9:00–12:00 en 13:30–17:00",
+    "field_name": "Volledige naam",
+    "field_name_placeholder": "Jan Janssen",
+    "field_email": "E-mailadres",
+    "field_email_placeholder": "u@voorbeeld.com",
+    "field_phone": "Telefoonnummer",
+    "field_phone_placeholder": "+32 ...",
+    "submit": "Afspraak bevestigen",
+    "submitting": "Verzenden...",
+    "success_title": "Aanvraag verzonden!",
+    "success_body": "Wij bevestigen uw tijdslot binnen 24 uur.",
+    "error": "Er is iets misgegaan. Probeer opnieuw of bel ons.",
+    "add_to_calendar": "Toevoegen aan agenda"
+  },
+  "services": {
+    "home_title": "Woonverzekering",
+    "home_sub": "Huurders en eigenaars — de juiste dekking voor Brusselse bewoners",
+    "auto_title": "Autoverzekering",
+    "auto_sub": "Auto's, motoren, campers — volledig gedekt, eerlijk geprijsd",
+    "family_title": "Gezin & Bescherming",
+    "family_sub": "Rechtsbijstand, levensverzekering, ongevallendekking",
+    "savings_title": "Sparen & Pensioen",
+    "savings_sub": "Pensioensparen, AG Invest+, langetermijnsparen",
+    "employees_title": "Werknemersverzekering",
+    "employees_sub": "Arbeidsongevallen, ziektekostenverzekering, pensioenplannen",
+    "liability_title": "Beroepsaansprakelijkheid",
+    "liability_sub": "Bescherming tegen claims wegens beroepsfouten",
+    "particulier": {
+      "mobilite": {
+        "title": "Mobiliteit",
+        "subtitle": "Auto, Motor, Fiets, Camper — volledige dekking voor al uw verplaatsingen",
+        "sections": [
+          {
+            "title": "Nos assurances mobilité",
+            "content": [
+              {
+                "title": "Autoverzekering",
+                "description": "Aansprakelijkheid en materiële bescherming voor uw voertuig met 24/7 wegenwacht",
+                "image": "https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto"
+              },
+              {
+                "title": "Motorfiets Verzekering",
+                "description": "Gespecialiseerde dekking voor motorfietsen, scooters en gemotoriseerde fietsen",
+                "image": "https://images.pexels.com/photos/2611686/pexels-photo-2611686.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/moto"
+              },
+              {
+                "title": "Fietsverzekering",
+                "description": "Volledige bescherming voor uw fietsen tegen diefstal, schade en aansprakelijkheid",
+                "image": "https://images.pexels.com/photos/1174103/pexels-photo-1174103.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/velo"
+              },
+              {
+                "title": "Motorhome Verzekering",
+                "description": "Dekking voor campers en caravans met gespecialiseerde wegenwacht",
+                "image": "https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/motorhome"
+              }
+            ]
+          }
+        ]
+      },
+      "auto": {
+        "title": "Autoverzekering",
+        "subtitle": "Volledige bescherming voor uw voertuig",
+        "sections": [
+          {
+            "title": "Dekking",
+            "content": [
+              {
+                "title": "Aansprakelijkheid",
+                "description": "Verplichte dekking die derden beschermt in geval van ongeluk waarvoor u aansprakelijk bent",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto/responsabilite-civile"
+              },
+              {
+                "title": "Materiële Schade",
+                "description": "Bescherming tegen schade aan uw voertuig veroorzaakt door botsing of incident",
+                "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto/dommages-materiels"
+              },
+              {
+                "title": "Diefstal en Brand",
+                "description": "Volledige dekking bij diefstal, diefstalpoging of brandschade aan uw auto",
+                "image": "https://images.pexels.com/photos/60504/pexels-photo-60504.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto/vol-et-incendie"
+              },
+              {
+                "title": "Rechtsbijstand",
+                "description": "Juridische bescherming en bijstand in geschillen met betrekking tot uw voertuig",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto/protection-juridique-auto"
+              },
+              {
+                "title": "Pechservice",
+                "description": "24/7 service met gratis sleepwagen en noodmechanische bijstand",
+                "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/auto/assistance-depannage"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "responsabilite-civile": {
+            "title": "Burgerlijke Aansprakelijkheid",
+            "subtitle": "Verplichte BA-verzekering voor uw voertuig",
+            "image": "https://images.pexels.com/photos/3862130/pexels-photo-3862130.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "De burgerlijke aansprakelijkheidsverzekering (BA Auto) is verplicht in België en dekt schade die u veroorzaakt aan andere personen, hun voertuigen en eigendommen. Onze dekking voldoet aan en overstijgt de Belgische wettelijke minimums.",
+              "Bij een ongeval waarvoor u aansprakelijk bent, worden alle lichamelijke en materiële schade voor derden gedekt zonder limiet op schadevergoeding voor lichamelijk letsel."
+            ],
+            "benefits": [
+              {
+                "icon": "Shield",
+                "title": "Onbeperkte lichamelijke schade",
+                "description": "Geen plafond voor schadevergoeding voor lichamelijk letsel aan slachtoffers van ongevallen"
+              },
+              {
+                "icon": "Car",
+                "title": "Schade aan voertuigen van derden",
+                "description": "Volledige reparatie- of vervangingskosten voor voertuigen beschadigd bij door u veroorzaakte ongevallen"
+              },
+              {
+                "icon": "Users",
+                "title": "Bescherming inzittenden",
+                "description": "Passagiers in uw voertuig zijn gedekt als derden bij letsel"
+              },
+              {
+                "icon": "Globe",
+                "title": "Europese dekking",
+                "description": "BA-dekking geldig in alle EU-lidstaten met groene kaart"
+              }
+            ]
+          },
+          "dommages-materiels": {
+            "title": "Materiële Schade",
+            "subtitle": "Bescherming tegen schade aan uw eigen voertuig",
+            "image": "https://images.pexels.com/photos/1545743/pexels-photo-1545743.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Materiële schade (Omnium of Mini-Omnium) beschermt uw eigen voertuig tegen botsingsschade, ongeacht schuld. Zowel gedeeltelijke als volledige omniumopties beschikbaar.",
+              "Overeengekomen voertuigwaarderegeling garandeert een eerlijke uitkering zonder afschrijvingsgeschillen, en een vervangend voertuig wordt verstrekt terwijl het uwe wordt gerepareerd."
+            ],
+            "benefits": [
+              {
+                "icon": "Car",
+                "title": "Botsingsschade",
+                "description": "Reparatiekosten voor uw voertuig na elke botsing, al dan niet uw schuld"
+              },
+              {
+                "icon": "CloudRain",
+                "title": "Weersomstandigheden en natuurgebeurtenissen",
+                "description": "Hagel, storm, overstromingen en andere weergerelateerde schade aan uw voertuig"
+              },
+              {
+                "icon": "Key",
+                "title": "Vervangend voertuig",
+                "description": "Huurauto verstrekt terwijl uw auto wordt gerepareerd"
+              },
+              {
+                "icon": "Euro",
+                "title": "Overeengekomen waardevereffening",
+                "description": "Uitkering gebaseerd op overeengekomen voertuigwaarde, geen afgeschreven marktschattingen"
+              }
+            ]
+          },
+          "vol-et-incendie": {
+            "title": "Diefstal en Brand",
+            "subtitle": "Dekking tegen voertuigdiefstal, poging tot diefstal en brand",
+            "image": "https://images.pexels.com/photos/4393668/pexels-photo-4393668.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Voertuigdiefstal is een significant risico in Brussel en de bredere Belgische stedelijke omgeving. Onze diefstal- en branddekking zorgt ervoor dat u volledig vergoed wordt als uw voertuig gestolen of beschadigd door brand.",
+              "Schade door diefstalpoging — gebroken ruiten, geforceerde sloten, beschadigd contactslot — is gedekt, zelfs wanneer het voertuig zelf niet wordt meegenomen."
+            ],
+            "benefits": [
+              {
+                "icon": "ShieldAlert",
+                "title": "Volledige diefstalsvervanging",
+                "description": "Marktwaardevervanging als uw voertuig niet binnen 30 dagen wordt teruggevonden"
+              },
+              {
+                "icon": "Flame",
+                "title": "Branddekking",
+                "description": "Volledige reparatie of vervanging als uw voertuig beschadigd of vernietigd is door brand"
+              },
+              {
+                "icon": "Lock",
+                "title": "Schade bij diefstalpoging",
+                "description": "Gebroken ruiten, sloten en contactslotschade bij diefstalpogingen gedekt"
+              },
+              {
+                "icon": "MapPin",
+                "title": "Traceerservice",
+                "description": "GPS-traceringsassistentie en coördinatie met politie voor gestolen voertuigen"
+              }
+            ]
+          },
+          "protection-juridique-auto": {
+            "title": "Rechtsbijstand Auto",
+            "subtitle": "Juridische bescherming en hulp bij voertuiggerelateerde geschillen",
+            "image": "https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Voertuiggerelateerde juridische geschillen — van betwiste aansprakelijkheid bij een ongeval tot garagegeschillen en verdediging bij verkeersboetes — zijn gedekt door onze auto-rechtsbijstand.",
+              "Deskundige juridische adviseurs behandelen uw zaak van eerste consultatie tot rechtbanksvertegenwoordiging, met alle bijbehorende kosten gedekt door uw polis."
+            ],
+            "benefits": [
+              {
+                "icon": "Scale",
+                "title": "Aansprakelijkheidsgeschillen bij ongevallen",
+                "description": "Juridische vertegenwoordiging wanneer schuld bij een ongeval door een andere partij wordt betwist"
+              },
+              {
+                "icon": "Gavel",
+                "title": "Verdediging bij verkeersboetes",
+                "description": "Juridische verdediging voor verkeersboetes die u wilt betwisten"
+              },
+              {
+                "icon": "Wrench",
+                "title": "Garage- en reparatiegeschillen",
+                "description": "Juridische hulp bij geschillen met garages over reparaties of facturering"
+              },
+              {
+                "icon": "Phone",
+                "title": "24/7 juridische helpdesk",
+                "description": "Onmiddellijke telefonische toegang tot gekwalificeerde juridische adviseurs dag en nacht"
+              }
+            ]
+          },
+          "assistance-depannage": {
+            "title": "Pechhulp",
+            "subtitle": "24/7 pechhulp en takelservice",
+            "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Pechhulp geeft u gemoedsrust in de wetenschap dat waar u ook pech heeft in België of Europa, hulp een telefoontje ver weg is. Onze 24/7 service stuurt een gekwalificeerde monteur of takelwagen.",
+              "Van lekke banden en lege accu's tot complexe mechanische storingen, wij dekken reparatie ter plaatse of takelen naar de dichtstbijzijnde erkende garage, plus doorgaand reizen voor u en uw passagiers."
+            ],
+            "benefits": [
+              {
+                "icon": "Wrench",
+                "title": "Reparatie ter plaatse",
+                "description": "Monteur op locatie voor kleine reparaties om u snel weer op weg te helpen"
+              },
+              {
+                "icon": "Truck",
+                "title": "Gratis takelservice",
+                "description": "Takelen naar de dichtstbijzijnde erkende garage zonder kosten voor u"
+              },
+              {
+                "icon": "Users",
+                "title": "Doorgaand reizen passagiers",
+                "description": "Transport of accommodatie voor u en passagiers als het voertuig niet gerepareerd kan worden"
+              },
+              {
+                "icon": "Globe",
+                "title": "Europese service",
+                "description": "Hulpnetwerk dat alle EU-landen plus Zwitserland en Noorwegen dekt"
+              }
+            ]
+          }
+        }
+      },
+      "moto": {
+        "title": "Motorfietsverzekering",
+        "subtitle": "Bescherming voor gemotoriseerde twee-wielers",
+        "sections": [
+          {
+            "title": "Dekking",
+            "content": [
+              {
+                "title": "Aansprakelijkheid",
+                "description": "Verplichte juridische dekking voor motorfietsen en gemotoriseerde tweewielers",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/moto/responsabilite-civile-moto"
+              },
+              {
+                "title": "Uitrustingsbescherming",
+                "description": "Dekking van uw uitrusting (helm, handschoenen, kleding) bij ongeluk of diefstal",
+                "image": "https://images.pexels.com/photos/2611686/pexels-photo-2611686.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/moto/protection-equipement"
+              },
+              {
+                "title": "Mechaische Bijstand",
+                "description": "Gespecialiseerde tweewieler-bijstand met sleepwagen en noodreparaties",
+                "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/moto/assistance-mecanique"
+              },
+              {
+                "title": "Materiële Schade",
+                "description": "Bescherming tegen schade aan uw motorfiets door incident, botsing of aansprakelijkheid",
+                "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/moto/dommages-materiels-moto"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "responsabilite-civile-moto": {
+            "title": "BA Motorfiets",
+            "subtitle": "Verplichte BA voor motorfietsen en scooters",
+            "image": "https://images.pexels.com/photos/2519374/pexels-photo-2519374.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Motorrijtuigenverzekering is wettelijk verplicht in België. Onze BA Moto polis dekt alle schade en letsel die u veroorzaakt aan derden tijdens het rijden, met dekking door de hele Europese Unie.",
+              "Onbeperkte schadevergoeding voor lichamelijk letsel zorgt ervoor dat slachtoffers volledige vergoeding ontvangen, en uw juridische kosten zijn gedekt bij een geschil."
+            ],
+            "benefits": [
+              {
+                "icon": "Shield",
+                "title": "Onbeperkte letselsdekking",
+                "description": "Geen plafond voor schadevergoeding voor lichamelijk letsel aan slachtoffers van ongevallen"
+              },
+              {
+                "icon": "Globe",
+                "title": "EU-brede geldigheid",
+                "description": "Dekking geldig in alle landen van de Europese Unie met internationale groene kaart"
+              },
+              {
+                "icon": "Users",
+                "title": "Passagiersdekking",
+                "description": "Passagiers op uw motorfiets zijn gedekt als derden bij letsel"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische verdediging inbegrepen",
+                "description": "Juridische vertegenwoordiging als aansprakelijkheid bij het ongeval wordt betwist"
+              }
+            ]
+          },
+          "protection-equipement": {
+            "title": "Bescherming Uitrusting",
+            "subtitle": "Dekking voor helm, handschoenen, jas en rijuitrusting",
+            "image": "https://images.pexels.com/photos/1452701/pexels-photo-1452701.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Kwaliteitsuitrusting voor motorrijden is duur. Onze uitrustingsbescherming dekt uw helm, handschoenen, jas, laarzen en andere rijkleding bij diefstal of schade bij een ongeval.",
+              "Nieuw-voor-oud-vervanging voor uitrusting jonger dan 2 jaar zorgt voor moderne veiligheidsgecertificeerde vervangingen in plaats van afgeschreven uitkeringen."
+            ],
+            "benefits": [
+              {
+                "icon": "HardHat",
+                "title": "Helmvervanging",
+                "description": "Gecertificeerde helm vervangen na elk ongeval, ook zonder zichtbare schade"
+              },
+              {
+                "icon": "Shirt",
+                "title": "Volledige rijuitrusting",
+                "description": "Jas, broek, handschoenen en laarzen gedekt voor diefstal of schade bij een ongeval"
+              },
+              {
+                "icon": "Star",
+                "title": "Nieuw voor oud onder 2 jaar",
+                "description": "Uitrusting jonger dan 2 jaar vervangen door het huidige equivalente model"
+              },
+              {
+                "icon": "Lock",
+                "title": "Diefstal van voertuig",
+                "description": "Uitrusting gestolen van uw geparkeerde motorfiets is gedekt door de polis"
+              }
+            ]
+          },
+          "assistance-mecanique": {
+            "title": "Mechanische Pechhulp",
+            "subtitle": "Gespecialiseerde pechhulp en takelservice voor tweewielers",
+            "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Motorfietsdefecten vereisen gespecialiseerde behandeling. Onze tweewieler-pechhulpservice stuurt monteurs en transporteurs uitgerust voor motorfietsen en scooters door heel België en Europa.",
+              "Als uw motorfiets niet ter plaatse gerepareerd kan worden, wordt speciaal motorfietsvervoer geregeld naar de dichtstbijzijnde erkende werkplaats, met alternatief vervoer voor u."
+            ],
+            "benefits": [
+              {
+                "icon": "Wrench",
+                "title": "Gespecialiseerde monteurs",
+                "description": "Op tweewielers getrainde monteurs gestuurd naar uw pechlocatie"
+              },
+              {
+                "icon": "Truck",
+                "title": "Motorfietsvervoer",
+                "description": "Gesloten vervoer voor uw motorfiets naar de dichtstbijzijnde werkplaats"
+              },
+              {
+                "icon": "MapPin",
+                "title": "België en Europa",
+                "description": "Dekking door heel België en alle EU-landen plus Zwitserland"
+              },
+              {
+                "icon": "Phone",
+                "title": "24/7 pechhulplijn",
+                "description": "Telefonische pechhulp de klok rond voor alle defectsituaties"
+              }
+            ]
+          },
+          "dommages-materiels-moto": {
+            "title": "Materiële Schade Moto",
+            "subtitle": "Bescherming voor uw motorfiets tegen botsingsschade en incidenten",
+            "image": "https://images.pexels.com/photos/2519374/pexels-photo-2519374.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Materiële schade voor uw motorfiets dekt reparatiekosten na een botsing of incident, ongeacht of u schuldig bent. Zowel mini-omnium als volledige omniumopties zijn beschikbaar.",
+              "Overeengekomen waardevereffening voorkomt afschrijvingsgeschillen en garandeert een eerlijke uitkering die de werkelijke waarde van uw motorfiets weerspiegelt."
+            ],
+            "benefits": [
+              {
+                "icon": "Car",
+                "title": "Botsingsreparatie",
+                "description": "Volledige reparatiekosten na botsing ongeacht schuld"
+              },
+              {
+                "icon": "CloudRain",
+                "title": "Weerschade",
+                "description": "Storm-, hagel- en overstromingsschade aan uw motorfiets gedekt"
+              },
+              {
+                "icon": "Euro",
+                "title": "Overeengekomen waarde-uitkering",
+                "description": "Uitkering gebaseerd op overeengekomen waarde, geen afgeschreven schattingen"
+              },
+              {
+                "icon": "Key",
+                "title": "Vervangende motorfiets",
+                "description": "Tijdelijke vervangende motorfiets terwijl de uwe wordt gerepareerd"
+              }
+            ]
+          }
+        }
+      },
+      "velo": {
+        "title": "Fietsverzekering",
+        "subtitle": "Bescherm uw fietsuitrusting",
+        "sections": [
+          {
+            "title": "Dekking",
+            "content": [
+              {
+                "title": "Diefstalschutz",
+                "description": "Volledige dekking in geval uw fiets wordt gestolen, ook met een hangslot",
+                "image": "https://images.pexels.com/photos/60504/pexels-photo-60504.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/velo/protection-vol-velo"
+              },
+              {
+                "title": "Materiële Schade",
+                "description": "Bescherming tegen schade en reparatiekosten na ongeluk of incident",
+                "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/velo/dommages-materiels-velo"
+              },
+              {
+                "title": "Reparatiebijstand",
+                "description": "Snelle reparatieservices en vervoerskosten bij pech of ongeluk",
+                "image": "https://images.pexels.com/photos/1174103/pexels-photo-1174103.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/velo/assistance-reparation"
+              },
+              {
+                "title": "Aansprakelijkheid",
+                "description": "Dekking van uw aansprakelijkheid in geval van ongeluk met betrokkenheid van derden",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/velo/responsabilite-civile-velo"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "protection-vol-velo": {
+            "title": "Diefstalbescherming Fiets",
+            "subtitle": "Volledige dekking als uw fiets gestolen wordt",
+            "image": "https://images.pexels.com/photos/276517/pexels-photo-276517.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Fietsdiefstal komt zeer vaak voor in Belgische steden. Onze diefstalbescherming dekt uw fiets of hij nu gestolen wordt van de straat, een parkeerplaats of zelfs uw woning, zolang hij beveiligd was met een goedgekeurd slot.",
+              "Elektrische fietsen en dure fietsen ontvangen volledige vervangingswaardedekking, zodat u snel na een diefstal weer op weg kunt."
+            ],
+            "benefits": [
+              {
+                "icon": "Lock",
+                "title": "Diefstal op straat en binnenshuis",
+                "description": "Dekking of uw fiets gestolen wordt op openbare of privéplekken"
+              },
+              {
+                "icon": "Zap",
+                "title": "Specifieke e-bike dekking",
+                "description": "Accu en motor van elektrische fiets volledig gedekt voor diefstal"
+              },
+              {
+                "icon": "Star",
+                "title": "Volledige vervangingswaarde",
+                "description": "Vervanging aan huidige verkoopprijs voor fietsen jonger dan 3 jaar"
+              },
+              {
+                "icon": "Shield",
+                "title": "Accessoiredekking",
+                "description": "Verlichting, sloten, tassen en gemonteerde accessoires inbegrepen in dekking"
+              }
+            ]
+          },
+          "dommages-materiels-velo": {
+            "title": "Materiële Schade Fiets",
+            "subtitle": "Bescherming tegen schade en reparatiekosten na ongevallen",
+            "image": "https://images.pexels.com/photos/1208777/pexels-photo-1208777.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Fietsschade door botsingen, vallen en incidenten is gedekt door onze materiële schadebescherming. Of uw fiets nu beschadigd wordt door een portier of bij gladde omstandigheden, reparatiekosten worden vergoed.",
+              "Voor e-bikes worden elektronische componenten inclusief accu's, motoren en displays specifiek gedekt voor accidentele schade."
+            ],
+            "benefits": [
+              {
+                "icon": "Bike",
+                "title": "Botsingsschade",
+                "description": "Reparatiekosten na botsing met voertuigen, obstakels of andere fietsers"
+              },
+              {
+                "icon": "Zap",
+                "title": "E-bike elektronica",
+                "description": "Accu-, motor- en displayschade gedekt voor elektrische fietsen"
+              },
+              {
+                "icon": "Wrench",
+                "title": "Frame en onderdelen",
+                "description": "Reparatie of vervanging van frame, wielen, remmen en aandrijving gedekt"
+              },
+              {
+                "icon": "Star",
+                "title": "Nieuw voor oud onder 2 jaar",
+                "description": "Fietsen jonger dan 2 jaar vervangen aan volledige verkoopprijs bij schade voorbij reparatie"
+              }
+            ]
+          },
+          "assistance-reparation": {
+            "title": "Reparatiehulp",
+            "subtitle": "Snelle reparatie- en vervoersdiensten bij defecten en ongevallen",
+            "image": "https://images.pexels.com/photos/1595236/pexels-photo-1595236.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Wanneer uw fiets ver van huis defect raakt, regelt onze hulpservice vervoer terug naar uw woning of de dichtstbijzijnde fietsenwerkplaats, zodat u nooit gestrand bent.",
+              "Spoedgerefereerde fietsreparaties en gedeeltelijke kostenvergoeding voor urgente reparaties uitgevoerd bij lokale winkels zijn inbegrepen in de service."
+            ],
+            "benefits": [
+              {
+                "icon": "Truck",
+                "title": "Vervoer naar huis",
+                "description": "Fiets- en rijdervervoer naar huis of een reparatiewerkplaats bij defect"
+              },
+              {
+                "icon": "Wrench",
+                "title": "Noodreparatiereferentie",
+                "description": "Netwerk van erkende Brusselse reparatiewerkplaatsen voor prioriteitsservice"
+              },
+              {
+                "icon": "Euro",
+                "title": "Reparatiekostenbijdrage",
+                "description": "Gedeeltelijke vergoeding van spoedreperatiekosten tot gedekte limieten"
+              },
+              {
+                "icon": "Phone",
+                "title": "Hulplijn",
+                "description": "Speciale telefoonlijn voor defectsituaties tijdens pendeltijden"
+              }
+            ]
+          },
+          "responsabilite-civile-velo": {
+            "title": "BA Fiets",
+            "subtitle": "Dekking van uw aansprakelijkheid als u een derde bezeert of schade veroorzaakt",
+            "image": "https://images.pexels.com/photos/2364143/pexels-photo-2364143.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Als fietser kunt u aansprakelijk worden gesteld als u een voetganger bezeert of schade veroorzaakt aan eigendom. Onze fiets-BA dekt u tegen deze claims zonder financiële stress.",
+              "Juridische verdedigingskosten zijn inbegrepen als uw aansprakelijkheid wordt betwist, en de dekking strekt zich uit tot familieleden die de fiets ook gebruiken."
+            ],
+            "benefits": [
+              {
+                "icon": "Shield",
+                "title": "Lichamelijk letsel aan derden",
+                "description": "Volledige vergoeding voor letsel veroorzaakt aan voetgangers of andere weggebruikers"
+              },
+              {
+                "icon": "Home",
+                "title": "Materiële schade",
+                "description": "Schade aan voertuigen, winkelramen of ander eigendom veroorzaakt bij fietsincidenten"
+              },
+              {
+                "icon": "Users",
+                "title": "Familieleden gedekt",
+                "description": "Echtgenoot en kinderen die de fiets gebruiken zijn ook gedekt onder de polis"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische verdediging",
+                "description": "Juridische kosten gedekt als uw aansprakelijkheid wordt betwist door de benadeelde partij"
+              }
+            ]
+          }
+        }
+      },
+      "motorhome": {
+        "title": "Camperverzekering",
+        "subtitle": "Dekking voor campers en caravans",
+        "sections": [
+          {
+            "title": "Dekking",
+            "content": [
+              {
+                "title": "Aansprakelijkheid",
+                "description": "Juridische dekking voor schade aan derden met uw camper of caravan",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/motorhome/responsabilite-civile-motorhome"
+              },
+              {
+                "title": "Materiële Schade",
+                "description": "Bescherming tegen schade aan uw motorhome door incident, botsing of aansprakelijkheid",
+                "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/motorhome/dommages-materiels-motorhome"
+              },
+              {
+                "title": "Wegenwacht",
+                "description": "24/7 gespecialiseerde service met sleepwagen, reparatie en pechservice voor campers",
+                "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/motorhome/assistance-specialisee"
+              },
+              {
+                "title": "Binnenuitrusting",
+                "description": "Dekking van uw binnenuitrusting, elektrohuishoudelijke apparaten en voorzieningen",
+                "image": "https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/mobilite/motorhome/equipement-interieur"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "responsabilite-civile-motorhome": {
+            "title": "BA Camper",
+            "subtitle": "Aansprakelijkheidsdekking voor uw camper of caravan",
+            "image": "https://images.pexels.com/photos/1112993/pexels-photo-1112993.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Camperverzekering is verplicht en dekt alle schade en letsel veroorzaakt aan derden tijdens het rijden of trekken van uw camper of caravan door België en Europa.",
+              "Door de omvang en het gewicht van campers kunnen potentiële schades aanzienlijk zijn. Onze onbeperkte persoonlijke letselsdekking zorgt ervoor dat slachtoffers volledige vergoeding ontvangen."
+            ],
+            "benefits": [
+              {
+                "icon": "Shield",
+                "title": "Onbeperkte letselvergoeding",
+                "description": "Geen limiet op claims voor lichamelijk letsel bij incidenten met uw camper"
+              },
+              {
+                "icon": "Globe",
+                "title": "Europese geldigheid",
+                "description": "Dekking in alle EU-landen, Zwitserland en Noorwegen met groene kaart"
+              },
+              {
+                "icon": "Truck",
+                "title": "Caravantrekken gedekt",
+                "description": "Aansprakelijkheid strekt zich uit tot schade veroorzaakt door getrokken caravan of aanhangwagen"
+              },
+              {
+                "icon": "Users",
+                "title": "Alle genoemde bestuurders",
+                "description": "Alle bestuurders op de polis zijn gedekt voor aansprakelijkheid"
+              }
+            ]
+          },
+          "dommages-materiels-motorhome": {
+            "title": "Materiële Schade Camper",
+            "subtitle": "Dekking voor schade aan uw camper bij botsingen of incidenten",
+            "image": "https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Campers vertegenwoordigen een aanzienlijke investering en vereisen uitgebreide materiële schadedekking. Onze polis dekt botsingsschade, weergebeurtenissen en andere incidenten.",
+              "Interieuruitrusting, apparaten en op maat gemaakte inrichtingen die uniek zijn voor uw camper zijn specifiek gedekt, niet alleen de voertuigstructuur."
+            ],
+            "benefits": [
+              {
+                "icon": "Car",
+                "title": "Botsings- en ongevalsschade",
+                "description": "Volledige reparatiekosten na elke botsing ongeacht schuld"
+              },
+              {
+                "icon": "CloudRain",
+                "title": "Weerschade",
+                "description": "Storm-, hagel- en overstromingsschade aan exterieur en interieur van uw camper"
+              },
+              {
+                "icon": "Home",
+                "title": "Interieuruitrusting gedekt",
+                "description": "Keukenkasten, bedden, badkamer en woongedeelte meubilair inbegrepen"
+              },
+              {
+                "icon": "Euro",
+                "title": "Overeengekomen waardevereffening",
+                "description": "Camper verzekerd aan overeengekomen waarde om afschrijvingsgeschillen te voorkomen"
+              }
+            ]
+          },
+          "assistance-specialisee": {
+            "title": "Gespecialiseerde Pechhulp",
+            "subtitle": "24/7 gespecialiseerde camperpechhulp en bergingsservice",
+            "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Camperdefecten vereisen gespecialiseerde bergingsvoertuigen en uitrusting. Onze speciale camperpechhulpservice heeft de juiste uitrusting voor voertuigen van alle maten overal in Europa.",
+              "Als uw camper niet binnen 24 uur gerepareerd kan worden, worden de alternatieve accommodatiekosten voor uw reisgezelschap gedekt terwijl het voertuig wordt gerepareerd."
+            ],
+            "benefits": [
+              {
+                "icon": "Truck",
+                "title": "Gespecialiseerde zware berging",
+                "description": "Bergingsvoertuigen uitgerust voor campers en grote bestelwagens"
+              },
+              {
+                "icon": "Hotel",
+                "title": "Alternatieve accommodatie",
+                "description": "Hotelkosten gedekt voor uw reisgezelschap als camper niet snel gerepareerd kan worden"
+              },
+              {
+                "icon": "MapPin",
+                "title": "Europees netwerk",
+                "description": "Hulpnetwerk door alle Europese landen voor totale gemoedsrust"
+              },
+              {
+                "icon": "Phone",
+                "title": "Meertalige helpdesk",
+                "description": "24/7 hulp beschikbaar in het Frans, Nederlands, Engels en Duits"
+              }
+            ]
+          },
+          "equipement-interieur": {
+            "title": "Interieuruitrusting",
+            "subtitle": "Dekking voor binnenapparaten, inrichtingen en uitrusting",
+            "image": "https://images.pexels.com/photos/4825701/pexels-photo-4825701.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Het interieur van uw camper bevat apparaten, elektronica en op maat gemaakte inrichtingen die normaal gesproken niet gedekt zijn door standaard voertuigpolissen. Onze interieuruitrustingsdekking vult dit gat.",
+              "Van zonnepanelen en satellietsystemen tot koelkasten en entertainmentsystemen, alle uitrusting die het camperleven comfortabel maakt, is beschermd."
+            ],
+            "benefits": [
+              {
+                "icon": "Zap",
+                "title": "Elektrische systemen",
+                "description": "Zonnepanelen, omvormers en 12V elektrische systemen gedekt voor schade of diefstal"
+              },
+              {
+                "icon": "Tv",
+                "title": "Entertainmentuitrusting",
+                "description": "TV, schotelantenne en audiosystemen gedekt binnen en op het dak"
+              },
+              {
+                "icon": "Utensils",
+                "title": "Keukenapparaten",
+                "description": "Gasfornuis, koelkast, magnetron en watersystemen gedekt"
+              },
+              {
+                "icon": "Lock",
+                "title": "Diefstal uit camper",
+                "description": "Uitrusting en persoonlijke bezittingen gestolen uit uw afgesloten camper gedekt"
+              }
+            ]
+          }
+        }
+      },
+      "habitation": {
+        "title": "Huisverzekering",
+        "subtitle": "Huurders en eigenaren — volledige bescherming voor uw huis",
+        "sections": [
+          {
+            "title": "Soorten dekking",
+            "content": [
+              {
+                "title": "Brandverzekering",
+                "description": "Bescherming tegen schade veroorzaakt door brand, rook en gerelateerde incidenten",
+                "image": "https://images.pexels.com/photos/266696/pexels-photo-266696.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/incendie"
+              },
+              {
+                "title": "Diefstalverzekering",
+                "description": "Volledige dekking tegen diefstal, inbraak en diefstalpoging",
+                "image": "https://images.pexels.com/photos/60504/pexels-photo-60504.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/vol"
+              },
+              {
+                "title": "Materiële Schade",
+                "description": "Bescherming van uw bezittingen tegen schade veroorzaakt door verschillende incidenten",
+                "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/degats-des-eaux"
+              },
+              {
+                "title": "Aansprakelijkheid",
+                "description": "Dekking van uw aansprakelijkheid tegenover derden in uw woning",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/responsabilite-civile"
+              }
+            ]
+          }
+        ]
+      },
+      "incendie": {
+        "title": "Brandverzekering",
+        "subtitle": "Bescherming tegen brandschade",
+        "sections": [
+          {
+            "title": "Branddekkingen",
+            "content": [
+              {
+                "title": "Brandschade",
+                "description": "Volledige dekking van directe schade veroorzaakt door brand en verbranding",
+                "image": "https://images.pexels.com/photos/266696/pexels-photo-266696.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/incendie/degats-du-feu"
+              },
+              {
+                "title": "Rook en Roet",
+                "description": "Bescherming tegen schade veroorzaakt door rook, roet en verbrandingsgassen",
+                "image": "https://images.pexels.com/photos/2885320/pexels-photo-2885320.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/incendie/fumee-et-suie"
+              },
+              {
+                "title": "Tijdelijke Verhuizing",
+                "description": "Huisvestings- en verhuizingskosten terwijl uw woning wordt gerepareerd",
+                "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/incendie/relogement-temporaire"
+              },
+              {
+                "title": "Herstel en Schoonmaak",
+                "description": "Professionele schoonmaakservices en herstel na brandschade",
+                "image": "https://images.pexels.com/photos/4239091/pexels-photo-4239091.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/incendie/recuperation-nettoyage"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "degats-du-feu": {
+            "title": "Brandschade",
+            "subtitle": "Volledige dekking van directe schade veroorzaakt door brand en verbranding",
+            "image": "https://images.pexels.com/photos/1335077/pexels-photo-1335077.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Brandschadedekking beschermt uw woning tegen alle directe schade veroorzaakt door brand, verbranding en gerelateerde incidenten. Van keukenbranden tot structurele branden, uw eigendom is volledig gedekt.",
+              "Ons brandverzekeringspakket omvat snelle interventie, professionele expertise en volledige herbouwkosten zodat u uw woning kunt herstellen zonder financiële stress."
+            ],
+            "benefits": [
+              {
+                "icon": "Flame",
+                "title": "Volledige structuurdirekking",
+                "description": "Volledige reparatie of herbouw van muren, dak en structuur beschadigd door brand"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Inhoud inbegrepen",
+                "description": "Meubels, apparaten en persoonlijke bezittingen vernietigd door brand zijn gedekt"
+              },
+              {
+                "icon": "Clock",
+                "title": "Snelle schadebehandeling",
+                "description": "Prioritaire expertise binnen 48 uur na aangifte om herstellingen snel te starten"
+              },
+              {
+                "icon": "Euro",
+                "title": "Geen vrijstelling bij totaalverlies",
+                "description": "Geen vrijstelling van toepassing bij totaalverlies van uw woning"
+              }
+            ]
+          },
+          "fumee-et-suie": {
+            "title": "Rook en Roet",
+            "subtitle": "Bescherming tegen schade veroorzaakt door rook, roet en verbrandingsgassen",
+            "image": "https://images.pexels.com/photos/3771807/pexels-photo-3771807.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Rook en roet kunnen uitgebreide schade veroorzaken aan muren, plafonds, stoffen en elektronica, zelfs wanneer een brand snel wordt geblust. Onze dekking zorgt voor volledige vergoeding van deze verborgen kosten.",
+              "Professionele reinigings- en decontaminatiediensten zijn inbegrepen, samen met vervanging van items die permanent bevlekt of aangetast zijn door verbrandingsgassen."
+            ],
+            "benefits": [
+              {
+                "icon": "Wind",
+                "title": "Volledige decontaminatiekosten",
+                "description": "Professionele reiniging van alle oppervlakken, textiel en ventilatiesystemen getroffen door rook"
+              },
+              {
+                "icon": "Home",
+                "title": "Decoratie en herschildering",
+                "description": "Herschilderen en behangen van ruimtes beschadigd door roet en rookverkleuring"
+              },
+              {
+                "icon": "Tv",
+                "title": "Vervanging elektronica",
+                "description": "Elektronische apparaten aangetast door rookgassen gedekt voor vervanging"
+              },
+              {
+                "icon": "CheckCircle",
+                "title": "Luchtkwaliteitsherstel",
+                "description": "Luchtzuivering en geurverwijderingbehandelingen inbegrepen in de schade"
+              }
+            ]
+          },
+          "relogement-temporaire": {
+            "title": "Tijdelijke Herhuisvesting",
+            "subtitle": "Huisvesting en verhuiskosten terwijl uw woning wordt gerepareerd",
+            "image": "https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Wanneer brand uw woning onbewoonbaar maakt, dekken wij de kosten van tijdelijke huisvesting voor u en uw gezin — hotels, gemeubileerde appartementen of andere geschikte accommodatie — voor de volledige duur van de herstellingen.",
+              "Verhuiskosten inclusief verhuizing, opslagkosten en extra leefkosten boven uw normaal budget worden vergoed zodat u zich kunt concentreren op herstel."
+            ],
+            "benefits": [
+              {
+                "icon": "Hotel",
+                "title": "Hotel of gemeubileerde huur",
+                "description": "Tot 12 maanden tijdelijke huisvesting gedekt op vergelijkbaar niveau als uw woning"
+              },
+              {
+                "icon": "Truck",
+                "title": "Verhuis- en opslagkosten",
+                "description": "Professionele verhuizing en veilige opslag van uw bezittingen tijdens herstellingen"
+              },
+              {
+                "icon": "Utensils",
+                "title": "Extra leefkosten",
+                "description": "Extra voedsel-, transport- en dagelijkse kosten boven normaal budget worden vergoed"
+              },
+              {
+                "icon": "Phone",
+                "title": "24/7 herhuisvestingshulp",
+                "description": "Noodhuisvestingscoördinatieservice beschikbaar de klok rond"
+              }
+            ]
+          },
+          "recuperation-nettoyage": {
+            "title": "Herstel en Reiniging",
+            "subtitle": "Professionele restauratie en reinigingsdiensten na brandschade",
+            "image": "https://images.pexels.com/photos/4239091/pexels-photo-4239091.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Na een brand zijn professioneel herstel en reiniging essentieel voordat enige reconstructie kan beginnen. Onze polis dekt de volledige kosten van gespecialiseerde brandschaderestauratiebedrijven.",
+              "Van puinruiming en structureel drogen tot grondige reiniging en berging van persoonlijke bezittingen, elke stap van het herstelproces is inbegrepen in uw dekking."
+            ],
+            "benefits": [
+              {
+                "icon": "Trash2",
+                "title": "Puinruiming",
+                "description": "Volledige verwijdering van beschadigde materialen en brandresten van het pand"
+              },
+              {
+                "icon": "Droplets",
+                "title": "Water- en vochtbehandeling",
+                "description": "Drogen en behandeling van waterschade veroorzaakt door brandbestrijding"
+              },
+              {
+                "icon": "Package",
+                "title": "Berging en herstel",
+                "description": "Professionele berging van onbeschadigde of herstelbare persoonlijke items en waardevolle spullen"
+              },
+              {
+                "icon": "Star",
+                "title": "Gecertificeerde restauratiebedrijven",
+                "description": "Toegang tot ons netwerk van gecertificeerde brandrestauratiespecialisten in België"
+              }
+            ]
+          }
+        }
+      },
+      "vol": {
+        "title": "Diefstalverzekering",
+        "subtitle": "Bescherm uw eigendommen tegen diefstal en inbraak",
+        "sections": [
+          {
+            "title": "Diefstalbeveiliging",
+            "content": [
+              {
+                "title": "Huisraad",
+                "description": "Volledige dekking van uw meubilair en persoonlijke bezittingen tegen diefstal",
+                "image": "https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/vol/biens-mobiliers"
+              },
+              {
+                "title": "Apparaten en Elektronica",
+                "description": "Bescherming van uw elektrische, elektronische en technische apparatuur",
+                "image": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/vol/electromenagers-electronique"
+              },
+              {
+                "title": "Sieraden en Waarden",
+                "description": "Speciale dekking voor sieraden, horloges en waardevolle objecten",
+                "image": "https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/vol/bijoux-valeurs"
+              },
+              {
+                "title": "Persoonlijke Spullen",
+                "description": "Bescherming van uw kleding, bagage en persoonlijke bezittingen tegen diefstal",
+                "image": "https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/habitation/vol/effets-personnels"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "biens-mobiliers": {
+            "title": "Huisraad",
+            "subtitle": "Volledige dekking van uw meubels en persoonlijke bezittingen tegen diefstal",
+            "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Uw meubels, kleding, huishoudelijke goederen en persoonlijke bezittingen zijn gedekt tegen diefstal en inbraak. Of een raam gebroken is of een deur geforceerd, de schade en verliezen worden vergoed.",
+              "Wij dekken de vervangingswaarde zodat u gestolen items kunt vervangen door gelijkwaardige nieuwe exemplaren, geen afgeschreven schattingen."
+            ],
+            "benefits": [
+              {
+                "icon": "Sofa",
+                "title": "Alle meubels gedekt",
+                "description": "Alle meubels en huishoudelijke items vervangen aan huidige marktwaarde"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Inbraakschade",
+                "description": "Reparatiekosten voor gebroken sloten, deuren en ramen veroorzaakt tijdens inbraak"
+              },
+              {
+                "icon": "Package",
+                "title": "Kleding en textiel",
+                "description": "Kleding, beddengoed en persoonlijk textiel gestolen uit uw woning worden vergoed"
+              },
+              {
+                "icon": "AlertCircle",
+                "title": "Poging tot inbraak",
+                "description": "Schade van mislukte inbraakpogingen is gedekt, ook als er niets gestolen is"
+              }
+            ]
+          },
+          "electromenagers-electronique": {
+            "title": "Apparaten en Elektronica",
+            "subtitle": "Bescherming van elektrische, elektronische en technische apparatuur tegen diefstal",
+            "image": "https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Televisies, computers, audiosystemen, keukenapparaten en andere elektronische apparaten zijn populaire doelwitten voor inbrekers. Onze dekking garandeert volledige vervanging aan huidige verkoopprijzen.",
+              "Nieuw-voor-oud-vervanging is van toepassing op elektronica jonger dan 3 jaar, zodat u een modern equivalent ontvangt in plaats van een afgeschreven uitkering."
+            ],
+            "benefits": [
+              {
+                "icon": "Tv",
+                "title": "TV en audiosystemen",
+                "description": "Alle televisies, geluidssystemen en home cinema-apparatuur gedekt aan volledige waarde"
+              },
+              {
+                "icon": "Laptop",
+                "title": "Computers en tablets",
+                "description": "Laptops, desktop-pc's, tablets en randapparatuur vervangen aan huidige marktprijs"
+              },
+              {
+                "icon": "Zap",
+                "title": "Keukenapparaten",
+                "description": "Grote en kleine keukenapparaten inclusief koelkasten, ovens en koffiezetten"
+              },
+              {
+                "icon": "Smartphone",
+                "title": "Smart home-apparaten",
+                "description": "Slimme luidsprekers, beveiligingscamera's en domotica-apparaten zijn gedekt"
+              }
+            ]
+          },
+          "bijoux-valeurs": {
+            "title": "Sieraden en Waarden",
+            "subtitle": "Gespecialiseerde dekking voor sieraden, horloges en waardevolle objecten",
+            "image": "https://images.pexels.com/photos/248077/pexels-photo-248077.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Sieraden, luxehorloges, kunstwerken en verzamelobjecten vereisen specifieke dekking buiten de standaard limieten van de woonverzekering. Onze waardevollenextensie biedt toegewijde bescherming met overeengekomen waarden.",
+              "Items zijn gedekt zowel in uw woning als wanneer u ze draagt. Professionele taxatiehulp is beschikbaar om ervoor te zorgen dat uw bezittingen adequaat verzekerd zijn."
+            ],
+            "benefits": [
+              {
+                "icon": "Gem",
+                "title": "Overeengekomen waardevereffening",
+                "description": "Items verzekerd aan overeengekomen waarde zodat er geen discussie is over de waarde bij schade"
+              },
+              {
+                "icon": "Eye",
+                "title": "Professionele taxatiedienst",
+                "description": "Professionele taxatieassistentie voor sieraden en kunst zonder extra kosten"
+              },
+              {
+                "icon": "Lock",
+                "title": "Stimulans voor kluisopslag",
+                "description": "Verlaagde premie wanneer waardevolle spullen worden bewaard in een goedgekeurde thuiskluis"
+              },
+              {
+                "icon": "Globe",
+                "title": "Optie wereldwijde dekking",
+                "description": "Optionele wereldwijde dekking voor sieraden gedragen of meegenomen buiten de woning"
+              }
+            ]
+          },
+          "effets-personnels": {
+            "title": "Persoonlijke Spullen",
+            "subtitle": "Dekking voor kleding, bagage en persoonlijke items tegen diefstal",
+            "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Persoonlijke spullen inclusief kleding, handtassen, bagage en alledaagse persoonlijke items zijn gedekt wanneer ze gestolen worden uit uw woning tijdens een inbraak.",
+              "De dekking houdt rekening met redelijke slijtage en omvat vervangingskosten zodat uw dagelijks leven wordt hersteld met minimale verstoring."
+            ],
+            "benefits": [
+              {
+                "icon": "ShoppingBag",
+                "title": "Kledingvervanging",
+                "description": "Alle kleding en accessoires gestolen uit uw woning vergoed aan vervangingswaarde"
+              },
+              {
+                "icon": "Briefcase",
+                "title": "Bagage en tassen",
+                "description": "Koffers, rugzakken en handtassen gedekt als ze meegenomen worden tijdens een inbraak"
+              },
+              {
+                "icon": "Watch",
+                "title": "Alledaagse accessoires",
+                "description": "Alledaagse horloges, brillen en persoonlijke accessoires inbegrepen in dekking"
+              },
+              {
+                "icon": "Key",
+                "title": "Slotvervanging",
+                "description": "Alle sloten en sleutels vervangen na diefstal om uw woning opnieuw te beveiligen"
+              }
+            ]
+          }
+        }
+      },
+      "bailleur_locataire": {
+        "title": "Huurbaas-Huurder Verzekering",
+        "subtitle": "Specifieke dekking voor huurrelaties",
+        "sections": [
+          {
+            "title": "Rechten en verplichtingen",
+            "content": [
+              "Onbetaalde huurverzekering",
+              "Huurdersschadebescherming",
+              "Huurderaansprakelijkheid",
+              "Juridische verdediging van huisbas",
+              "Administratief beheer"
+            ]
+          }
+        ]
+      },
+      "familie": {
+        "title": "Familie & Rechtsbijstand",
+        "subtitle": "Complete familiaalverzekering en rechtsbijstand — dekking voor alle risico's",
+        "sections": [
+          {
+            "title": "Familiedekking",
+            "content": [
+              {
+                "icon": "Heart",
+                "title": "Uitgebreide familiaalverzekering",
+                "description": "Complete bescherming voor u en uw gezin met meerdere dekkingen aangepast aan uw behoeften",
+                "image": "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale"
+              },
+              {
+                "icon": "AlertTriangle",
+                "title": "Bescherming tegen ongevallen en invaliditeit",
+                "description": "Dekking voor persoonlijke ongevallen en tijdelijke of permanente arbeidsongeschiktheid",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents"
+              },
+              {
+                "icon": "Shield",
+                "title": "Overlijdens- en inkomstenzekering",
+                "description": "Kapitaal en inkomsten voor uw naasten in geval van overlijden van kostwinner",
+                "image": "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces"
+              },
+              {
+                "icon": "Plane",
+                "title": "Reisverzekering",
+                "description": "Complete dekking voor al uw familietrips met hulp in het buitenland",
+                "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische bijstand",
+                "description": "24/7 juridisch advies en procesvertegenwoordiging voor al uw persoonlijke geschillen",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique"
+              }
+            ]
+          }
+        ]
+      },
+      "familiale": {
+        "title": "Familiaalverzekering",
+        "subtitle": "Complete bescherming voor uw gezin",
+        "sections": [
+          {
+            "title": "Inbegrepen dekkingen",
+            "content": [
+              {
+                "title": "Dekking kinderen en ouders",
+                "description": "Uitgebreide bescherming voor alle gezinsleden inclusief kinderen en bejaarde ouders",
+                "image": "https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale/enfants-parents"
+              },
+              {
+                "title": "Familiaal gezondheidsondersteuning",
+                "description": "Gezondheidsondersteuningsdiensten en medische hulp beschikbaar voor het hele gezin",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale/assistance-sante-famille"
+              },
+              {
+                "title": "Gezinsondersteuningsdiensten",
+                "description": "Hulp en sociale bijstand wanneer gezinnen financiële moeilijkheden ondervinden",
+                "image": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale/services-soutien-famille"
+              },
+              {
+                "title": "Gezinsinkomst bij overlijden",
+                "description": "Gegarandeerde inkomsten voor echtgenoot en kinderen bij overlijden van kostwinner",
+                "image": "https://images.pexels.com/photos/6044266/pexels-photo-6044266.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale/rente-familiale-deces"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "enfants-parents": {
+            "title": "Dekking Kinderen en Ouders",
+            "subtitle": "Uitgebreide bescherming voor alle familieleden",
+            "image": "https://images.pexels.com/photos/1128318/pexels-photo-1128318.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Onze familieverzekering strekt zich uit tot alle huishoudleden, inclusief kinderen op school, bejaarde ouders die bij u wonen en andere afhankelijke personen.",
+              "Dekking volgt familieleden door het dagelijks leven, van schoolactiviteiten en sport tot alledaagse ongelukken thuis of in het openbaar."
+            ],
+            "benefits": [
+              {
+                "icon": "Users",
+                "title": "Alle huishoudleden",
+                "description": "Elke persoon die op het verzekerde adres woont automatisch gedekt"
+              },
+              {
+                "icon": "School",
+                "title": "Schoolactiviteiten",
+                "description": "Ongelukken tijdens schooltijd en buitenschoolse activiteiten gedekt"
+              },
+              {
+                "icon": "Heart",
+                "title": "Dekking bejaarde ouders",
+                "description": "Ouders wonend in het huishouden inbegrepen zonder leeftijdsbeperking"
+              },
+              {
+                "icon": "Baby",
+                "title": "Pasgeborenen inbegrepen",
+                "description": "Nieuwe familieleden gedekt vanaf geboorte zonder polisupdate vereist"
+              }
+            ]
+          },
+          "assistance-sante-famille": {
+            "title": "Familiale Gezondheidshulp",
+            "subtitle": "Gezondheidshulp en medische ondersteuning voor het hele gezin",
+            "image": "https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Familiale gezondheidshulp biedt een reeks medische ondersteuningsdiensten toegankelijk voor alle familieleden, van huisartsreferenties en tweede medische meningen tot thuiszorg.",
+              "Teleconsultaties, mentale gezondheidshulp en specialistenreferentiecoördinatie zijn inbegrepen om ervoor te zorgen dat uw gezin op het juiste moment zorg ontvangt."
+            ],
+            "benefits": [
+              {
+                "icon": "Phone",
+                "title": "24/7 medische hulplijn",
+                "description": "Permanente telefonische toegang tot gekwalificeerde medische adviseurs"
+              },
+              {
+                "icon": "Brain",
+                "title": "Psychologische ondersteuning",
+                "description": "Tot 8 sessies met een gekwalificeerde psycholoog na een traumatische gebeurtenis"
+              },
+              {
+                "icon": "Stethoscope",
+                "title": "Tweede medisch advies",
+                "description": "Deskundige tweede opiniedienst voor ernstige diagnoses zonder extra kosten"
+              },
+              {
+                "icon": "Home",
+                "title": "Thuiszorgcoördinatie",
+                "description": "Hulp bij het organiseren van thuisverpleging of zorgdiensten na ziekenhuisopname"
+              }
+            ]
+          },
+          "rente-familiale-deces": {
+            "title": "Gezinsinkomen bij Overlijden",
+            "subtitle": "Gegarandeerd inkomen voor echtgenoot en kinderen als de kostwinner overlijdt",
+            "image": "https://images.pexels.com/photos/1303081/pexels-photo-1303081.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Het overlijden van een kostwinner kan een gezin in acute financiële moeilijkheden brengen. Onze familiale overlijdensuitkering biedt een gegarandeerd maandelijks inkomen aan de langstlevende echtgenoot en kinderen.",
+              "Kapitaalsuitkeringsopties zijn ook beschikbaar naast of in plaats van inkomen, wat flexibiliteit biedt om een hypotheek af te lossen of onmiddellijke kosten te dekken."
+            ],
+            "benefits": [
+              {
+                "icon": "Euro",
+                "title": "Maandelijks gegarandeerd inkomen",
+                "description": "Regelmatig inkomen betaald aan langstlevende echtgenoot voor maximaal 20 jaar na overlijden"
+              },
+              {
+                "icon": "GraduationCap",
+                "title": "Onderwijsfonds kinderen",
+                "description": "Extra kapitaal om de opleiding van kinderen tot en met universiteit te financieren"
+              },
+              {
+                "icon": "Home",
+                "title": "Hypotheekbeschermingsoptie",
+                "description": "Kapitaalsoptie om de uitstaande hypotheek af te lossen"
+              },
+              {
+                "icon": "Clock",
+                "title": "Snelle uitbetalingsgarantie",
+                "description": "Eerste betaling binnen 30 dagen na indiening van overlijdensakte"
+              }
+            ]
+          },
+          "services-soutien-famille": {
+            "title": "Familiale Ondersteuningsdiensten",
+            "subtitle": "Praktische hulp wanneer gezinnen moeilijke situaties doormaken",
+            "image": "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Levensgebeurtenissen zoals ernstige ziekte, invaliditeit of het verlies van een kostwinner creëren praktische uitdagingen naast financiële. Onze ondersteuningsdiensten bieden praktische hulp wanneer u het meest nodig heeft.",
+              "Van kinderopvangcoördinatie en huishoudelijke hulp tot administratieve ondersteuning en juridisch advies, wij helpen gezinnen moeilijke periodes te navigeren."
+            ],
+            "benefits": [
+              {
+                "icon": "Baby",
+                "title": "Noodkinderopvang",
+                "description": "Kinderopvangcoördinatie als een ouder gehospitaliseerd of arbeidsongeschikt is"
+              },
+              {
+                "icon": "Home",
+                "title": "Huishoudelijke hulp",
+                "description": "Huishoudelijke assistentie en woningonderhoud tijdens herstelperiodes"
+              },
+              {
+                "icon": "FileText",
+                "title": "Administratieve ondersteuning",
+                "description": "Hulp bij overheidsuitkeringen, schadeclaims en papierwerk"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische begeleiding",
+                "description": "Toegang tot juridische adviseurs voor familierecht, erfenissen en geschillen"
+              }
+            ]
+          }
+        }
+      },
+      "accidents": {
+        "title": "Ongevallen & Invaliditeit",
+        "subtitle": "Bescherming tegen persoonlijke ongevallen",
+        "sections": [
+          {
+            "title": "Ongevallendekking",
+            "content": [
+              {
+                "title": "24/7 ongelallenverzekering",
+                "description": "Complete dekking voor ongevallen die op elk moment van dag of nacht plaatsvinden",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents/accidents-24h"
+              },
+              {
+                "title": "Permanente invaliditeitsdekking",
+                "description": "Financiële bescherming bij permanente arbeidsongeschiktheid door een ongeval",
+                "image": "https://images.pexels.com/photos/3952234/pexels-photo-3952234.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents/invalidite-permanente"
+              },
+              {
+                "title": "Medische en ziekenhuiskosten",
+                "description": "Vergoeding van medische en ziekenhuiskosten als gevolg van ongevallen",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents/frais-medicaux-hospitaliers"
+              },
+              {
+                "title": "Temporaire invaliditeitsinkomsten",
+                "description": "Inkomstevervanging tijdens perioden van tijdelijke arbeidsongeschiktheid",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents/incapacite-temporaire"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "accidents-24h": {
+            "title": "Ontzellingen 24u/24",
+            "subtitle": "Volledige dekking voor ongelukken op elk moment van de dag of nacht",
+            "image": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Onze 24/7 ongelukdekking beschermt u tegen de financiële gevolgen van elk persoonlijk ongeluk, of het nu op het werk, thuis, tijdens sport of vrijetijdsactiviteiten plaatsvindt.",
+              "Dekking is wereldwijd en continu — er is geen beperking op het tijdstip of de plaats van het ongeluk, wat u complete gemoedsrust geeft in alle dagelijkse situaties."
+            ],
+            "benefits": [
+              {
+                "icon": "Clock",
+                "title": "Permanente bescherming",
+                "description": "Dekking actief 24 uur per dag, 7 dagen per week, 365 dagen per jaar"
+              },
+              {
+                "icon": "Globe",
+                "title": "Wereldwijde dekking",
+                "description": "Ongelukken gedekt overal ter wereld, niet alleen in België"
+              },
+              {
+                "icon": "Activity",
+                "title": "Sport en vrije tijd",
+                "description": "Ongelukken tijdens sportactiviteiten en hobby's zijn gedekt"
+              },
+              {
+                "icon": "Zap",
+                "title": "Onmiddellijke uitbetalingsgarantie",
+                "description": "Uitkeringen betaald binnen 30 dagen na medische certificering van het ongeluk"
+              }
+            ]
+          },
+          "invalidite-permanente": {
+            "title": "Blijvende Invaliditeitsdekking",
+            "subtitle": "Financiële bescherming bij blijvende invaliditeit",
+            "image": "https://images.pexels.com/photos/3768913/pexels-photo-3768913.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Blijvende invaliditeit door een ongeluk kan uw leven en werkvermogen fundamenteel veranderen. Onze invaliditeitsuitkering biedt een kapitaalsuitkering op basis van de invaliditeitsgraad beoordeeld door een onafhankelijk medisch expert.",
+              "Gedeeltelijke invaliditeit is gedekt op pro-ratabasis, zodat zelfs gedeeltelijk functieverlies resulteert in betekenisvolle financiële steun."
+            ],
+            "benefits": [
+              {
+                "icon": "BarChart2",
+                "title": "Gedeeltelijke invaliditeit pro-rata",
+                "description": "Vergoeding in verhouding tot invaliditeitsgraad vanaf 5% opwaarts"
+              },
+              {
+                "icon": "UserCheck",
+                "title": "Onafhankelijke medische beoordeling",
+                "description": "Invaliditeitsgraad beoordeeld door een neutrale, onafhankelijke medische expert"
+              },
+              {
+                "icon": "Euro",
+                "title": "Eenmalige kapitaaluitkering",
+                "description": "Eenmalige betaling waardoor u uw woning of levensstijl kunt aanpassen"
+              },
+              {
+                "icon": "RefreshCw",
+                "title": "Revalidatieondersteuning",
+                "description": "Vergoeding van revalidatiekosten om het herstelpotentieel te maximaliseren"
+              }
+            ]
+          },
+          "frais-medicaux-hospitaliers": {
+            "title": "Medische en Ziekenhuiskosten",
+            "subtitle": "Terugbetaling van medische kosten als gevolg van ongelukken",
+            "image": "https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Ongelukken genereren medische kosten die niet altijd volledig gedekt zijn door de Belgische publieke ziekteverzekering. Onze ongelukmedische dekking vult uw wettelijke terugbetalingen aan.",
+              "Spoedbehandeling, ziekenhuisopname, kinesitherapie, tandheelkundige reparatie en prothesen na ongelukken worden allemaal vergoed tot de verzekerde limiet."
+            ],
+            "benefits": [
+              {
+                "icon": "Stethoscope",
+                "title": "Spoedbehandeling",
+                "description": "Kosten voor spoedeisende hulp en urgente zorg volledig vergoed"
+              },
+              {
+                "icon": "Activity",
+                "title": "Kinesitherapie",
+                "description": "Volledige kinesitherapiekuur na ongelukverwonding gedekt"
+              },
+              {
+                "icon": "Smile",
+                "title": "Tandheelkundige reparatie",
+                "description": "Tandheelkundige verwondingen door ongelukken gerepareerd en vergoed"
+              },
+              {
+                "icon": "Package",
+                "title": "Prothesen en hulpmiddelen",
+                "description": "Protheseledematen, rolstoelen en mobiliteitshulpmiddelen gedekt na ongeluk"
+              }
+            ]
+          },
+          "incapacite-temporaire": {
+            "title": "Tijdelijke Arbeidsongeschiktheidsinkomen",
+            "subtitle": "Inkomensvervangend inkomen tijdens tijdelijke arbeidsongeschiktheid door ongelukken",
+            "image": "https://images.pexels.com/photos/4386370/pexels-photo-4386370.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Wanneer een ongeluk u tijdelijk verhindert te werken, betaalt onze dagelijkse uitkering een vaste dagvergoeding voor elke dag dat u medisch gecertificeerd bent als werkonbekwaam.",
+              "De uitkering begint vanaf de eerste dag van invaliditeit (of na een korte wachttijd afhankelijk van uw gekozen optie) en gaat door totdat u arbeidsbekwaam wordt verklaard."
+            ],
+            "benefits": [
+              {
+                "icon": "Euro",
+                "title": "Dagelijkse gelduitkering",
+                "description": "Vaste dagelijkse vergoeding betaald voor elke dag van gecertificeerde werkonbekwaamheid"
+              },
+              {
+                "icon": "Calendar",
+                "title": "Optie vanaf dag één",
+                "description": "Optionele dekking vanaf de allereerste dag van invaliditeit zonder wachttijd"
+              },
+              {
+                "icon": "Briefcase",
+                "title": "Bescherming zelfstandigen",
+                "description": "Bijzonder waardevol voor zelfstandigen wiens inkomen onmiddellijk stopt bij invaliditeit"
+              },
+              {
+                "icon": "FileText",
+                "title": "Eenvoudige certificering",
+                "description": "Uitkering getriggerd door huisartscertificaat, geen complex claimsproces"
+              }
+            ]
+          }
+        }
+      },
+      "deces": {
+        "title": "Overlijdensverzekering",
+        "subtitle": "Financiële bescherming voor uw dierbaren",
+        "sections": [
+          {
+            "title": "Overlijdensbescherming",
+            "content": [
+              {
+                "title": "Kapitaal bij overlijden",
+                "description": "Kapitaal uitbetaald aan aangewezen begunstigden in geval van overlijden verzekerde",
+                "image": "https://images.pexels.com/photos/6044266/pexels-photo-6044266.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces/capital-deces"
+              },
+              {
+                "title": "Inkomsten partner overlevende",
+                "description": "Maandelijkse of jaarlijkse gegarandeerde inkomsten voor overlevende echtgenoot",
+                "image": "https://images.pexels.com/photos/6238072/pexels-photo-6238072.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces/rente-conjoint"
+              },
+              {
+                "title": "Dekking minderjarige kinderen",
+                "description": "Aanvullend kapitaal of inkomsten ter ondersteuning van scholing minderjarige kinderen",
+                "image": "https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces/protection-enfants-mineurs"
+              },
+              {
+                "title": "Snelle uitbetaling aan begunstigden",
+                "description": "Versneld proces voor betaling van kapitaal aan aangewezen begunstigden",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces/paiement-accelere"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "capital-deces": {
+            "title": "Overlijdenskapitaal",
+            "subtitle": "Eenmalige uitkering aan begunstigden bij overlijden van de verzekerde",
+            "image": "https://images.pexels.com/photos/3943716/pexels-photo-3943716.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Een overlijdenskapitaalpolis voorziet in een eenmalige uitkering aan uw aangewezen begunstigden bij uw overlijden. Het kapitaal kan gebruikt worden om een hypotheek af te lossen, begrafeniskosten te dekken of financiële stabiliteit te bieden.",
+              "U kiest het kapitaalbedrag en de begunstigden. Dekking is beschikbaar met of zonder medisch onderzoek afhankelijk van de verzekerde som, en premies zijn vast voor de duur van de polis."
+            ],
+            "benefits": [
+              {
+                "icon": "Euro",
+                "title": "Flexibele kapitaalbedragen",
+                "description": "Kies het kapitaal van €25.000 tot €1.000.000 op basis van de behoeften van uw gezin"
+              },
+              {
+                "icon": "Users",
+                "title": "Aangewezen begunstigden",
+                "description": "U wijst precies aan wie het kapitaal ontvangt en in welke verhoudingen"
+              },
+              {
+                "icon": "Clock",
+                "title": "30-daagse betalingsgarantie",
+                "description": "Kapitaal betaald aan begunstigden binnen 30 dagen na ontvangst van overlijdensakte"
+              },
+              {
+                "icon": "Home",
+                "title": "Gebruik voor hypotheekbescherming",
+                "description": "Kapitaal dimensioneel afgestemd om uw uitstaande hypotheek af te lossen"
+              }
+            ]
+          },
+          "rente-conjoint": {
+            "title": "Nabestaandenrente Echtgenoot",
+            "subtitle": "Maandelijks gegarandeerd inkomen voor de langstlevende echtgenoot",
+            "image": "https://images.pexels.com/photos/3807734/pexels-photo-3807734.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Een nabestaandenrentepolis garandeert uw echtgenoot een maandelijks of jaarlijks inkomen voor een bepaalde periode of levenslang na uw overlijden.",
+              "Inkomen kan geïndexeerd worden aan inflatie en kan een minimale nabestaandengarantie bevatten die een minimale totaaluitkering verzekert ongeacht wanneer de langstlevende overlijdt."
+            ],
+            "benefits": [
+              {
+                "icon": "Calendar",
+                "title": "Optie levenslang inkomen",
+                "description": "Inkomen betaald aan langstlevende echtgenoot voor hun gehele resterende leven"
+              },
+              {
+                "icon": "TrendingUp",
+                "title": "Inflatieindexering",
+                "description": "Inkomen jaarlijks geïndexeerd om koopkracht in de loop der tijd te behouden"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Minimale uitbetalingsgarantie",
+                "description": "Gegarandeerde minimale totaaluitkering ongeacht de levensduur van de begunstigde"
+              },
+              {
+                "icon": "FileText",
+                "title": "Fiscaal gunstige structuur",
+                "description": "Nabestaandenrenteuitkeringen profiteren van gunstige Belgische fiscale behandeling"
+              }
+            ]
+          },
+          "protection-enfants-mineurs": {
+            "title": "Bescherming Minderjarige Kinderen",
+            "subtitle": "Kapitaal of inkomen om de opleiding van kinderen na het overlijden van een ouder te ondersteunen",
+            "image": "https://images.pexels.com/photos/1416736/pexels-photo-1416736.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Het overlijden van een ouder creëert niet alleen emotionele maar ook financiële uitdagingen voor minderjarige kinderen. Onze kinderenoverlijdensuitkering biedt toegewijd kapitaal of maandelijks inkomen om onderwijs te financieren.",
+              "Uitkeringen kunnen gestructureerd worden om te stijgen bij sleutelmijlpalen — middelbaar, hoger onderwijs — wat adequate financiering in elke fase garandeert."
+            ],
+            "benefits": [
+              {
+                "icon": "GraduationCap",
+                "title": "Onderwijskapitaal",
+                "description": "Toegewijd kapitaal om basis-, secundair en hoger onderwijs te financieren"
+              },
+              {
+                "icon": "TrendingUp",
+                "title": "Mijlpaalgebaseerde betalingen",
+                "description": "Gestructureerde betalingen afgestemd op sleuteleducatietransities"
+              },
+              {
+                "icon": "Baby",
+                "title": "Uitkering per kind",
+                "description": "Apart kapitaal of inkomen toegewezen aan elk minderjarig kind in het gezin"
+              },
+              {
+                "icon": "Calendar",
+                "title": "Tot meerderjarigheid",
+                "description": "Uitkeringen betaald totdat elk kind 18 bereikt of 25 als nog in opleiding"
+              }
+            ]
+          },
+          "paiement-accelere": {
+            "title": "Snelle Uitbetaling aan Begunstigden",
+            "subtitle": "Versneld uitbetalingsproces voor overlijdensuitkeringen",
+            "image": "https://images.pexels.com/photos/4386367/pexels-photo-4386367.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Ons prioriteitsclaims-proces zorgt ervoor dat overlijdensuitkeringen uw begunstigden zo snel mogelijk bereiken — doorgaans binnen 30 dagen na ontvangst van een geldige overlijdensakte.",
+              "Een toegewijde schadeadviseur wordt aan uw familie toegewezen vanaf het moment van melding om hen door het proces te leiden en papierwerk te minimaliseren."
+            ],
+            "benefits": [
+              {
+                "icon": "Clock",
+                "title": "30-daagse betalingsdoelstelling",
+                "description": "Kapitaal of eerste inkomstenbetaling binnen 30 dagen na geldige claimindiening"
+              },
+              {
+                "icon": "UserCheck",
+                "title": "Toegewijde schadeadviseur",
+                "description": "Persoonlijke schadebehandelaar toegewezen om uw familie door het proces te begeleiden"
+              },
+              {
+                "icon": "FileText",
+                "title": "Vereenvoudigd papierwerk",
+                "description": "Minimale documentatievereisten — overlijdensakte en identiteitsbewijs zijn voldoende"
+              },
+              {
+                "icon": "Phone",
+                "title": "24/7 rouwlijn",
+                "description": "Directe ondersteuningslijn beschikbaar om te melden en het claimsproces te starten"
+              }
+            ]
+          }
+        }
+      },
+      "voyage": {
+        "title": "Reisverzekering",
+        "subtitle": "Complete dekking voor uw reizen",
+        "sections": [
+          {
+            "title": "Reisdekking",
+            "content": [
+              {
+                "title": "Medische bijstand in het buitenland",
+                "description": "24/7 medische dienst en medische evacuatie indien nodig tijdens uw reizen",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage/assistance-medicale-etranger"
+              },
+              {
+                "title": "Medische evacuatie",
+                "description": "Complete dekking van medische repatriëring bij ernstige ziekenhuisopname in het buitenland",
+                "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage/evacuation-medicale"
+              },
+              {
+                "title": "Vluchtannulering en vertraging",
+                "description": "Vergoeding indien uw reis wordt geannuleerd of vlucht aanzienlijk vertraagd",
+                "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage/annulation-retard-vol"
+              },
+              {
+                "title": "Bagages en persoonlijke bezittingen",
+                "description": "Bescherming en vergoeding bij verlies, diefstal of beschadiging van bagage",
+                "image": "https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage/bagages-effets-personnels"
+              },
+              {
+                "title": "Aansprakelijkheidsverzekering",
+                "description": "Aansprakelijkheidsdekking voor schade veroorzaakt aan derden tijdens uw reis",
+                "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage/responsabilite-civile-voyage"
+              }
+            ]
+          }
+        ],
+        "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "coverages": {
+          "assistance-medicale-etranger": {
+            "title": "Medische Hulp in het Buitenland",
+            "subtitle": "24/7 medische service en evacuatie tijdens uw reizen",
+            "image": "https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Medische noodgevallen in het buitenland kunnen beangstigend en duur zijn. Onze medische hulpservice is 24/7 beschikbaar in meerdere talen om uw zorg te coördineren, lokale ziekenhuizen te contacteren en betalingsgaranties te regelen.",
+              "Van een eenvoudige huisartsbezoek tot noodoperatie, wij regelen de logistiek zodat u zich kunt concentreren op herstel. Alle medische kosten worden direct gedekt."
+            ],
+            "benefits": [
+              {
+                "icon": "Phone",
+                "title": "24/7 meertalige hulplijn",
+                "description": "Medische hulplijn beschikbaar in het Frans, Nederlands, Engels en meer"
+              },
+              {
+                "icon": "Stethoscope",
+                "title": "Ziekenhuiskostengarantie",
+                "description": "Directe betalingsgarantie aan buitenlandse ziekenhuizen — geen voorschot vereist"
+              },
+              {
+                "icon": "Globe",
+                "title": "Wereldwijde dekking",
+                "description": "Medische hulp beschikbaar in elk land inclusief buiten Europa"
+              },
+              {
+                "icon": "UserCheck",
+                "title": "Medische monitoring",
+                "description": "Ons team monitort uw toestand gedurende de hele ziekenhuisopname in het buitenland"
+              }
+            ]
+          },
+          "evacuation-medicale": {
+            "title": "Medische Evacuatie",
+            "subtitle": "Repatriëring bij ernstige ziekenhuisopname in het buitenland",
+            "image": "https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Als u ernstig ziek of gewond bent in het buitenland en gespecialiseerde behandeling nodig heeft die lokaal niet beschikbaar is, organiseert onze medische evacuatieservice medisch begeleide repatriëring.",
+              "Alle kosten — vliegambulance, medische begeleiding, grondvervoer en gezinslidreizen — zijn gedekt zonder limiet."
+            ],
+            "benefits": [
+              {
+                "icon": "Plane",
+                "title": "Vliegambulanceservice",
+                "description": "Medisch uitgerust luchtvervoer terug naar België wanneer medisch noodzakelijk"
+              },
+              {
+                "icon": "Users",
+                "title": "Reiskosten gezinslid",
+                "description": "Reiskosten van één begeleidend gezinslid gedekt tijdens repatriëring"
+              },
+              {
+                "icon": "Home",
+                "title": "Repatriëring van stoffelijk overschot",
+                "description": "Waardige repatriëring van stoffelijk overschot naar België gedekt bij overlijden"
+              },
+              {
+                "icon": "Stethoscope",
+                "title": "Medische begeleiding",
+                "description": "Gekwalificeerde medische professional die u begeleidt tijdens evacuatievlucht"
+              }
+            ]
+          },
+          "annulation-retard-vol": {
+            "title": "Vluchtannulering en -vertraging",
+            "subtitle": "Vergoeding als uw reis geannuleerd is of vlucht aanzienlijk vertraagd is",
+            "image": "https://images.pexels.com/photos/1534057/pexels-photo-1534057.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Reisverstoringen kunnen leiden tot aanzienlijk financieel verlies — niet-terugbetaalbare hotelreserveringen, tourpakketten en evenementtickets. Onze annulerings- en vertragingsdekking vergoedt deze kosten.",
+              "Gedekte redenen omvatten ziekte, overlijden in de familie, ontslag, jurydienst, natuurrampen en insolventie van de luchtvaartmaatschappij."
+            ],
+            "benefits": [
+              {
+                "icon": "Calendar",
+                "title": "Reisannulering",
+                "description": "Niet-terugbetaalbare vooruitbetaalde kosten vergoed als reis geannuleerd voor gedekte redenen"
+              },
+              {
+                "icon": "Clock",
+                "title": "Vertragingsvergoeding",
+                "description": "Dagelijkse vergoeding voor vertragingen van meer dan 4 uur inclusief maaltijden en accommodatie"
+              },
+              {
+                "icon": "AlertCircle",
+                "title": "Gemiste overstap",
+                "description": "Extra kosten gedekt wanneer een vertraging een gemiste overstapvlucht veroorzaakt"
+              },
+              {
+                "icon": "Briefcase",
+                "title": "Insolventie luchtvaartmaatschappij",
+                "description": "Vergoeding als uw luchtvaartmaatschappij of touroperator insolvent wordt"
+              }
+            ]
+          },
+          "bagages-effets-personnels": {
+            "title": "Bagage en Persoonlijke Spullen",
+            "subtitle": "Bescherming voor verloren, gestolen of beschadigde bagage tijdens reizen",
+            "image": "https://images.pexels.com/photos/1282315/pexels-photo-1282315.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Verloren bagage en gestolen bezittingen kunnen uw hele reis verstoren. Onze bagagedekking biedt vergoeding voor verloren, gestolen of beschadigde bagage en persoonlijke spullen, plus noodaankopen als uw tassen vertraagd zijn.",
+              "Waardevolle spullen, elektronica en sportuirusting in uw bagage kunnen specifiek worden aangegeven voor hogere dekkingslimieten."
+            ],
+            "benefits": [
+              {
+                "icon": "Briefcase",
+                "title": "Verloren of gestolen bagage",
+                "description": "Volledige vergoeding van bagageinhoud aan vervangingswaarde"
+              },
+              {
+                "icon": "Clock",
+                "title": "Vertraagde bagagevergoeding",
+                "description": "Noodaankoopallocatie als bagage meer dan 12 uur vertraagd is"
+              },
+              {
+                "icon": "Laptop",
+                "title": "Elektronicaverklaring",
+                "description": "Hogere limieten beschikbaar voor aangegeven elektronica en waardevolle spullen"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Aanvulling luchtvaartmaatschappij-aansprakelijkheid",
+                "description": "Dekt het gat tussen aansprakelijkheidslimieten van de luchtvaartmaatschappij en werkelijke itemwaarde"
+              }
+            ]
+          },
+          "responsabilite-civile-voyage": {
+            "title": "BA Reis",
+            "subtitle": "Aansprakelijkheidsdekking voor schade veroorzaakt aan derden tijdens uw reis",
+            "image": "https://images.pexels.com/photos/1436116/pexels-photo-1436116.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Ongelukken tijdens reizen kunnen leiden tot claims tegen u — een botsing op een skipiste, accidentele schade aan een hotelkamer of verwonding van een andere toerist. Onze reis-BA beschermt u.",
+              "Dekking strekt zich uit tot alle familieleden die samen reizen en omvat juridische verdedigingskosten als uw aansprakelijkheid wordt betwist."
+            ],
+            "benefits": [
+              {
+                "icon": "Shield",
+                "title": "Lichamelijk letsel aan derden",
+                "description": "Vergoeding voor letsel per ongeluk veroorzaakt aan anderen tijdens uw reis"
+              },
+              {
+                "icon": "Hotel",
+                "title": "Materiële schade",
+                "description": "Accidentele schade aan hotelkamers, huururusting en eigendom van derden"
+              },
+              {
+                "icon": "Users",
+                "title": "Heel gezin gedekt",
+                "description": "Alle familieleden op dezelfde reis gedekt onder de enkele polis"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische verdedigingskosten",
+                "description": "Advocaatkosten en proceskosten gedekt als aansprakelijkheid juridisch wordt betwist"
+              }
+            ]
+          }
+        }
+      },
+      "protection_juridique": {
+        "title": "Rechtsbijstand",
+        "subtitle": "Juridische hulp voor al uw geschillen",
+        "sections": [
+          {
+            "title": "Juridische diensten",
+            "content": [
+              {
+                "title": "24/7 juridisch advies",
+                "description": "Telefonisch advies van juridische experts beschikbaar dag en nacht",
+                "image": "https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique/conseil-juridique-24h"
+              },
+              {
+                "title": "Verdediging in gerechtszaken",
+                "description": "Vertegenwoordiging en verdediging door een advocaat in uw juridische procedures",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique/defense-en-justice"
+              },
+              {
+                "title": "Gerechtelijke kosten gedekt",
+                "description": "Complete dekking van gerechtelijke vergoedingen en advocaathonorariums",
+                "image": "https://images.pexels.com/photos/3943723/pexels-photo-3943723.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique/frais-juridiques"
+              },
+              {
+                "title": "Ondersteunde juridische verhaalsmogelijkheden",
+                "description": "Volledige ondersteuning in al uw juridische vorderingen en gerechtelijke procedures",
+                "image": "https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique/recours-juridique-assiste"
+              }
+            ]
+          }
+        ],
+        "coverages": {
+          "conseil-juridique-24h": {
+            "title": "Juridisch Advies 24/7",
+            "subtitle": "Telefonische consultatie met juridische experts beschikbaar dag en nacht",
+            "image": "https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Juridische vragen respecteren geen kantooruren. Onze 24/7 juridische advieslijn geeft u onmiddellijke telefonische toegang tot gekwalificeerde Belgische advocaten die u op elk moment kunnen adviseren.",
+              "Van consumentengeschillen en burenconflicten tot arbeidsrechtelijke vragen en familierecht, onze adviseurs dekken het volledige spectrum van alledaagse juridische zaken."
+            ],
+            "benefits": [
+              {
+                "icon": "Phone",
+                "title": "Permanente beschikbaarheid",
+                "description": "Juridische adviseurs beschikbaar per telefoon 24 uur per dag, 7 dagen per week"
+              },
+              {
+                "icon": "Scale",
+                "title": "Alle rechtsgebieden",
+                "description": "Advies over burgerlijk recht, consumentenrecht, arbeidsrecht, familierecht en bestuursrecht"
+              },
+              {
+                "icon": "Globe",
+                "title": "Frans, Nederlands en Engels",
+                "description": "Juridisch advies beschikbaar in alle drie Belgische nationale talen plus Engels"
+              },
+              {
+                "icon": "MessageCircle",
+                "title": "Schriftelijke opvolging",
+                "description": "Schriftelijke samenvatting van advies verstrekt na elke consultatie"
+              }
+            ]
+          },
+          "defense-en-justice": {
+            "title": "Verdediging in Rechte",
+            "subtitle": "Juridische vertegenwoordiging en verdediging in uw rechtsprocedures",
+            "image": "https://images.pexels.com/photos/1181395/pexels-photo-1181395.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Wanneer een geschil escaleert naar juridische procedures, financiert onze rechtsbijstandverzekering uw volledige juridische verdediging. U kiest uw eigen advocaat — wij betalen zijn honoraria en alle bijbehorende proceskosten.",
+              "Dekking is van toepassing op zowel verdediging tegen claims die tegen u worden ingediend als het indienen van claims namens u tegen een derde partij."
+            ],
+            "benefits": [
+              {
+                "icon": "Gavel",
+                "title": "Vrije advocaatkeuze",
+                "description": "U kiest uw eigen advocaat — wij dekken zijn honoraria zonder beperking"
+              },
+              {
+                "icon": "Scale",
+                "title": "Alle rechterlijke instanties",
+                "description": "Procedures in eerste aanleg, beroep en cassatie allemaal gedekt"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Vervolging en verdediging",
+                "description": "Dekking voor zowel claims indienen tegen anderen als verdediging tegen claims"
+              },
+              {
+                "icon": "Euro",
+                "title": "Geen plafond op juridische kosten",
+                "description": "Juridische kosten volledig gedekt zonder plafond voor gedekte geschillen"
+              }
+            ]
+          },
+          "frais-juridiques": {
+            "title": "Juridische Kosten Gedekt",
+            "subtitle": "Volledige dekking van proceskosten en advocaatkosten",
+            "image": "https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Juridische procedures genereren talrijke kosten buiten advocaatkosten — griffierechten, deskundigenkosten, deurwaarderskosten, vertaalkosten en meer. Onze polis dekt dit alles.",
+              "Zelfs als u uw zaak verliest, worden alle gemaakte kosten tot de polislimiet gedekt, waardoor u wordt beschermd tegen een dubbele financiële klap."
+            ],
+            "benefits": [
+              {
+                "icon": "FileText",
+                "title": "Griffierechten",
+                "description": "Alle officiële proceskosten en griffierechten volledig gedekt"
+              },
+              {
+                "icon": "UserCheck",
+                "title": "Deskundigenkosten",
+                "description": "Kosten van door de rechtbank aangestelde en privé ingeschakelde deskundigen gedekt"
+              },
+              {
+                "icon": "Truck",
+                "title": "Deurwaarderskosten",
+                "description": "Kosten van deurwaardersdiensten voor tenuitvoerlegging van rechterlijke uitspraken gedekt"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Kosten ook bij verlies",
+                "description": "Juridische kosten gedekt, ook als de rechtbank tegen u beslist"
+              }
+            ]
+          },
+          "recours-juridique-assiste": {
+            "title": "Ondersteund Juridisch Verhaal",
+            "subtitle": "Volledige ondersteuning bij al uw juridische claims en rechtszaken",
+            "image": "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1400",
+            "description": [
+              "Een juridische claim indienen kan complex en tijdrovend zijn. Onze ondersteunde verhaalservice biedt een toegewijde zaakmanager die uw juridisch team coördineert, deadlines bewaakt en u op de hoogte houdt.",
+              "Van eerste advies tot eindvonnis, u heeft één aanspreekpunt die uw situatie begrijpt en ervoor zorgt dat niets door de mazen van het net glipt."
+            ],
+            "benefits": [
+              {
+                "icon": "UserCheck",
+                "title": "Toegewijde zaakmanager",
+                "description": "Persoonlijke zaakcoördinator die u door uw juridische procedures begeleidt"
+              },
+              {
+                "icon": "Clock",
+                "title": "Deadlinebewaking",
+                "description": "Alle juridische deadlines bijgehouden en waarschuwingen gestuurd zodat niets gemist wordt"
+              },
+              {
+                "icon": "MessageCircle",
+                "title": "Regelmatige voortgangsupdates",
+                "description": "Statusupdates bij elke sleutelfase van uw zaak zonder dat u hoeft te vragen"
+              },
+              {
+                "icon": "Target",
+                "title": "Mediation eerst",
+                "description": "Bemiddeling en minnelijke schikking eerst onderzocht om tijd en kosten te besparen"
+              }
+            ]
+          }
+        }
+      },
+      "hospitalisation": {
+        "title": "Ziekenhuisverzekering",
+        "subtitle": "Individuele en collectieve ziekenhuisverzekering",
+        "sections": [
+          {
+            "title": "Ziekenhuisdekking",
+            "content": [
+              {
+                "title": "Ziekenhuisdekking",
+                "description": "Terugbetaling van ziekenhuiskosten en verblijfskosten",
+                "image": "https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/hospitalisation/individuelle"
+              },
+              {
+                "title": "Medische Dekking",
+                "description": "Terugbetaling van medische honoraria, consulten en behandelingen",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/hospitalisation/groupe"
+              },
+              {
+                "title": "Medische Bijstand",
+                "description": "Noodhulp en medische evacuatiediensten",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800"
+              },
+              {
+                "title": "Dagvergoeding",
+                "description": "Dagelijkse uitkering tijdens ziekenhuisopname of werkloosheid",
+                "image": "https://images.pexels.com/photos/1602726/pexels-photo-1602726.jpeg?auto=compress&cs=tinysrgb&w=800"
+              }
+            ]
+          }
+        ]
+      },
+      "individuelle": {
+        "title": "Individuele Ziekenhuisverzekering",
+        "subtitle": "Persoonlijke ziekenhuisdekking",
+        "sections": [
+          {
+            "title": "Inbegrepen diensten",
+            "content": [
+              "Particuliere kamer",
+              "Honoraria van artsen gedekt",
+              "Ziekenhuiskosten",
+              "Vervolgzorg na ziekenhuisopname"
+            ]
+          }
+        ]
+      },
+      "groupe": {
+        "title": "Groep Ziekenhuisverzekering",
+        "subtitle": "Collectieve ziekenhuisdekking",
+        "sections": [
+          {
+            "title": "Voor bedrijven",
+            "content": [
+              "Dekking voor alle werknemers",
+              "Voordelige groepstarieven",
+              "Vereenvoudigd beheer",
+              "Op maat gemaakte diensten"
+            ]
+          }
+        ]
+      },
+      "epargner": {
+        "title": "Sparen & Investeren",
+        "subtitle": "Spaaroplossingen en investeringen voor uw toekomst",
+        "sections": [
+          {
+            "title": "Spaar- en investeringsoplossingen",
+            "content": [
+              {
+                "title": "Spaarverzekeringsplannen",
+                "description": "Spaaroplossingen met geïntegreerde levensverzekering",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800"
+              },
+              {
+                "title": "Gediversifieerde Beleggingen",
+                "description": "Toegang tot gevarieerde beleggingsfondsen afgestemd op uw profiel",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800"
+              },
+              {
+                "title": "Regelmatige Opbrengsten",
+                "description": "Genereer regelmatige inkomsten en bouw uw vermogen op",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800"
+              },
+              {
+                "title": "Vermogensbescherming",
+                "description": "Beveilig uw spaargelden en draag uw erfenis veilig over",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800"
+              }
+            ]
+          }
+        ]
+      },
+      "pension": {
+        "title": "Pensioen",
+        "subtitle": "Pensioenoplossingen en pensioensparen voor uw toekomst",
+        "sections": [
+          {
+            "title": "Pensioenoplossingen",
+            "content": [
+              {
+                "title": "Pensioenplanning",
+                "description": "Bouw geleidelijk uw pensioenkapitaal op en zeker uw toekomst",
+                "image": "https://images.pexels.com/photos/6238072/pexels-photo-6238072.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/pension/epargne-pension"
+              },
+              {
+                "title": "Inkomensaanvulling",
+                "description": "Zorg voor een bevredigend levensniveau na uw beroepscarrière",
+                "image": "https://images.pexels.com/photos/6238072/pexels-photo-6238072.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/pension/epargne-longterme"
+              },
+              {
+                "title": "Gezinsbescherming",
+                "description": "Zorg voor het welzijn van uw familie bij overlijden of invaliditeit",
+                "image": "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/pension/assurance-groupe"
+              },
+              {
+                "title": "Kapitaalgroei",
+                "description": "Optimaliseer de groei en opbrengsten van uw pensioenuitkeringen",
+                "image": "https://images.pexels.com/photos/3943746/pexels-photo-3943746.jpeg?auto=compress&cs=tinysrgb&w=800"
+              }
+            ]
+          }
+        ]
+      },
+      "epargne_pension": {
+        "title": "Pensioensparen",
+        "subtitle": "Gepersonaliseerd pensioenplan",
+        "sections": [
+          {
+            "title": "Voordelen",
+            "content": [
+              "Belastingaftrek",
+              "Kapitaalbijdrage",
+              "Flexibele stortingen",
+              "Regelmatige rendementen",
+              "Pensioenveiligheid"
+            ]
+          }
+        ]
+      },
+      "epargne_longterme": {
+        "title": "Langdurige Spaarregeling",
+        "subtitle": "Investeringen voor uw toekomst",
+        "sections": [
+          {
+            "title": "Langetermijnstrategie",
+            "content": [
+              "Uitgebreide beleggingshorizonnen",
+              "Gelijktijdige groei",
+              "Diversificatiebeheer",
+              "Professionele ondersteuning",
+              "Accumulatieplannen"
+            ]
+          }
+        ]
+      },
+      "assurance_groupe": {
+        "title": "Groepspensioenverzekering",
+        "subtitle": "Collectief pensioenplan voor bedrijven",
+        "sections": [
+          {
+            "title": "Voor werkgevers",
+            "content": [
+              "Volledige pensioendekking",
+              "Belastingvoordelen",
+              "Gecentraliseerd beheer",
+              "Werkgeversbijdragen",
+              "Instelbare plannen"
+            ]
+          }
+        ]
+      },
+      "famille": {
+        "title": "Gezin en rechtsbescherming",
+        "subtitle": "Volledige gezinsverzekeringen en rechtsbescherming — dekking voor alle risico's",
+        "sections": [
+          {
+            "title": "Gezinsdekkingen",
+            "content": [
+              {
+                "icon": "Heart",
+                "title": "Uitgebreide familiaalverzekering",
+                "description": "Volledige bescherming voor u en uw gezin met meerdere dekkingen aangepast aan uw behoeften",
+                "image": "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/familiale"
+              },
+              {
+                "icon": "AlertTriangle",
+                "title": "Bescherming tegen ongevallen en invaliditeit",
+                "description": "Dekking bij persoonlijke ongevallen en tijdelijke of permanente invaliditeit",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/accidents"
+              },
+              {
+                "icon": "Shield",
+                "title": "Overlijdens- en inkomstenzekering",
+                "description": "Kapitaal en rente om uw naasten te beschermen bij overlijden van de kostwinner",
+                "image": "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/deces"
+              },
+              {
+                "icon": "Plane",
+                "title": "Reisverzekering",
+                "description": "Volledige dekking voor alle gezinsreizen met bijstand in het buitenland",
+                "image": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/voyage"
+              },
+              {
+                "icon": "Scale",
+                "title": "Juridische bijstand",
+                "description": "Juridisch advies 24/7 en verdediging voor alle persoonlijke of familiale geschillen",
+                "image": "https://images.pexels.com/photos/159866/pexels-photo-159866.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/particuliers/famille/protection-juridique"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "professionnel": {
+      "entreprise": {
+        "title": "Bedrijf",
+        "subtitle": "Uitgebreide verzekeringoplossingen ter bescherming van uw bedrijf",
+        "sections": [
+          {
+            "title": "Zakenverzekering",
+            "content": [
+              {
+                "title": "Beroepsaansprakelijkheid",
+                "description": "Dekking van uw beroepsaansprakelijkheid tegenover derden",
+                "image": "https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/entreprise/responsabilite"
+              },
+              {
+                "title": "Schadebijstand",
+                "description": "Bescherming van gebouwen, apparatuur en voorraad tegen incidenten",
+                "image": "https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/entreprise/batiments"
+              },
+              {
+                "title": "Personeelsverzekering",
+                "description": "Dekking van werkongeval en beroepsziekten",
+                "image": "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/personnel"
+              },
+              {
+                "title": "Cyberbeveiliging en Diefstal",
+                "description": "Bescherming tegen cyberrisico, gegevensdiefstal en fraude",
+                "image": "https://images.pexels.com/photos/60504/pexels-photo-60504.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/entreprise/materiel"
+              }
+            ]
+          }
+        ]
+      },
+      "vehicules": {
+        "title": "Beroepszekering Voertuigen",
+        "subtitle": "Bescherming voor uw wagenpark",
+        "sections": [
+          {
+            "title": "Voertuigdekking",
+            "content": [
+              "Wettelijke aansprakelijkheid",
+              "Materiaalsschadedekking",
+              "Diefstal en brand",
+              "Prioritaire pechverhelping",
+              "Chauffeursdekking"
+            ]
+          }
+        ]
+      },
+      "batiments": {
+        "title": "Gebouwverzekering",
+        "subtitle": "Bescherming van terreinen en installaties",
+        "sections": [
+          {
+            "title": "Gebouwdekking",
+            "content": [
+              "Volledige eigendommensschadedekking",
+              "Technische installatie dekking",
+              "Risicobescherming",
+              "Eigenaarsverzekering",
+              "Uitbreidingsdekking"
+            ]
+          }
+        ]
+      },
+      "materiel": {
+        "title": "Apparatuur & Materiaaldekking",
+        "subtitle": "Bescherming van uw materiële middelen",
+        "sections": [
+          {
+            "title": "Materiaaldekking",
+            "content": [
+              "Beroepsuitrustingsdekking",
+              "Machines- en gereedschapsverzekering",
+              "Elektronics- en IT-bescherming",
+              "Diefstal en schadevergoeding",
+              "Opslagumdekking"
+            ]
+          }
+        ]
+      },
+      "responsabilite": {
+        "title": "Beroepsaansprakelijkheid",
+        "subtitle": "Bescherming tegen aansprakelijkheidsvorderingen",
+        "sections": [
+          {
+            "title": "Aansprakelijkheidsdekking",
+            "content": [
+              "Algemene aansprakelijkheid",
+              "Product- en servicedekking",
+              "Schadevergoeding aan derden",
+              "Verdedigingskosten",
+              "Vorderingendekking"
+            ]
+          }
+        ]
+      },
+      "personnel": {
+        "title": "Personeel",
+        "subtitle": "Socialebescherming en gezondheidsoplossingen voor uw werknemers",
+        "sections": [
+          {
+            "title": "Personeelsbescherming",
+            "content": [
+              {
+                "title": "Ongevallenverzekering",
+                "description": "Dekking van werkongeval en lichamelijk letsel gerelateerd aan uw beroep",
+                "image": "https://images.pexels.com/photos/4167541/pexels-photo-4167541.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/personnel/accidents-travail"
+              },
+              {
+                "title": "Persoonlijke Bescherming",
+                "description": "Bescherming bij arbeidsongeschiktheid, invaliditeit of beroepsdood",
+                "image": "https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/personnel/assurance-groupe"
+              },
+              {
+                "title": "Beroepsdekking",
+                "description": "Bescherm uw beroepsstatus en zelfstandige activiteiten",
+                "image": "https://images.pexels.com/photos/416405/pexels-photo-416405.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/personnel/hospitalisation"
+              },
+              {
+                "title": "Beschermde Inkomens",
+                "description": "Zorg voor continuïteit van uw inkomsten bij activiteitsonderbreking",
+                "image": "https://images.pexels.com/photos/3943723/pexels-photo-3943723.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/revenu/revenu-garanti"
+              }
+            ]
+          }
+        ]
+      },
+      "accidents_travail": {
+        "title": "Bedrijfsongevallenverzekering",
+        "subtitle": "Werknemersbescherming tegen beroepsrisico's",
+        "sections": [
+          {
+            "title": "Ongevallendekking",
+            "content": [
+              "Bedrijfsongevallenvergoeding",
+              "Beroepsziekten",
+              "Gezondheidsvoordelen",
+              "Invaliditeitsinkomsten",
+              "Revalidingsondersteuning"
+            ]
+          }
+        ]
+      },
+      "assurance_groupe": {
+        "title": "Groepsverzekering",
+        "subtitle": "Collectieve gezondheidsbescherming voor werknemers",
+        "sections": [
+          {
+            "title": "Groepsdekking",
+            "content": [
+              "Collectieve zorgverzekering",
+              "Gezinsdekking werknemer",
+              "Tandarts- en gezichtsvoordelen",
+              "Preventieve diensten",
+              "Vereenvoudigde schadebeheer"
+            ]
+          }
+        ]
+      },
+      "hospitalisation": {
+        "title": "Beroeps Ziekenhuisdekking",
+        "subtitle": "Ziekenhuisdekking voor het bedrijf",
+        "sections": [
+          {
+            "title": "Ziekenhuisdiensten",
+            "content": [
+              "Ziekenhuiskostendekking",
+              "Temporaire invaliditeitsinkomsten",
+              "Ondersteuning na ziekenhuisopname",
+              "Aanvullende diensten",
+              "Administratief beheer"
+            ]
+          }
+        ]
+      },
+      "revenu": {
+        "title": "Inkomsten",
+        "subtitle": "Oplossingen voor beveiliging van beroepsinkomsten en vermogen",
+        "sections": [
+          {
+            "title": "Inkomstenbescherming",
+            "content": [
+              {
+                "title": "Inkomstendervingsdekking",
+                "description": "Bescherming van uw inkomsten bij arbeidsongeschiktheid of onderbreking",
+                "image": "https://images.pexels.com/photos/3943723/pexels-photo-3943723.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/revenu/revenu-garanti"
+              },
+              {
+                "title": "Werkloosheidsverzekering",
+                "description": "Aanvullend inkomen bij onvrijwillige werkloosheid of baanverlies",
+                "image": "https://images.pexels.com/photos/3943723/pexels-photo-3943723.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/revenu/pension"
+              },
+              {
+                "title": "Invaliditeitsrente",
+                "description": "Gegarandeerde maandelijkse rente bij blijvende of gedeeltelijke invaliditeit",
+                "image": "https://images.pexels.com/photos/3952234/pexels-photo-3952234.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/revenu/deces"
+              },
+              {
+                "title": "Kredietbescherming",
+                "description": "Bescherm uw leners en garandeer terugbetaling van leningen",
+                "image": "https://images.pexels.com/photos/3943723/pexels-photo-3943723.jpeg?auto=compress&cs=tinysrgb&w=800",
+                "href": "/professionnels/revenu/placements"
+              }
+            ]
+          }
+        ]
+      },
+      "revenu_garanti": {
+        "title": "Gegarandeerd Inkomen",
+        "subtitle": "Bescherming van beroepsinkomsten",
+        "sections": [
+          {
+            "title": "Inkomstendekking",
+            "content": [
+              "Invaliditeitsuitkeringen",
+              "Inkomstenvervanging",
+              "Vaste uitgavendekking",
+              "Bedrijfsheropstartondersteuning",
+              "Contractuele flexibiliteit"
+            ]
+          }
+        ]
+      },
+      "pension": {
+        "title": "Beroepspensioen",
+        "subtitle": "Pensioenplannen voor beroepsbeoefenaren",
+        "sections": [
+          {
+            "title": "Pensioensoplossingen",
+            "content": [
+              "Beroepspensioenbesparing",
+              "Partnerdekking",
+              "Flexibele pensioenplannen",
+              "Gegarandeerde pensioeninkomsten",
+              "Belastingvoordelen"
+            ]
+          }
+        ]
+      },
+      "deces": {
+        "title": "Beroeps Overlijdensverzekering",
+        "subtitle": "Bescherming echtgenoot en gezin",
+        "sections": [
+          {
+            "title": "Overlijdensdekking",
+            "content": [
+              "Overlijdenskapitaal",
+              "Inkomsten achterblijvers",
+              "Beroepsleeningdekking",
+              "Bedrijfsbescherming",
+              "Snelle uitbetaling"
+            ]
+          }
+        ]
+      },
+      "placements": {
+        "title": "Investeringsoplossingen",
+        "subtitle": "Vermogensbeheer en beleggen",
+        "sections": [
+          {
+            "title": "Investeringsstrategiëen",
+            "content": [
+              "Investeringsportefeuille",
+              "Gediversifieerde beleggingsfondsen",
+              "Vermogensbeheer",
+              "Beleggingsadvies",
+              "Prestatiebewaking"
+            ]
+          }
+        ]
+      }
+    },
+    "test": {
+      "sample": {
+        "title": "Voorbeelddienst",
+        "subtitle": "Dit is een testservicepagina om te controleren of de ServiceDetail-component correct wordt weergegeven met inhoud in lijst- en alinea-stijl.",
+        "sections": [
+          {
+            "title": "Wat is inbegrepen",
+            "content": [
+              "Eerste punt met gedetailleerde informatie",
+              "Tweede punt waarin dekking wordt uitgelegd",
+              "Derde punt over aanvullende voordelen",
+              "Vierde punt ter dekking van randgevallen"
+            ]
+          },
+          {
+            "title": "Hoe het werkt",
+            "content": "Deze sectie demonstreert inhoud in alineastijl. De ServiceDetail-component ondersteunt zowel opsommingslijsten (wanneer inhoud een array is) als vloeiende alineatekst (wanneer inhoud een string is). Deze flexibiliteit maakt verschillende inhoudsindelingen op servicepagina's mogelijk."
+          },
+          {
+            "title": "Volgende stappen",
+            "content": [
+              "Plan een gratis consult",
+              "Bespreek uw specifieke behoeften",
+              "Ontvang een op maat gemaakte offerte",
+              "Zorg ervoor dat de dekking geregeld is"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "documents": {
+    "title": "Documenten",
+    "subtitle": "Download nuttige documenten",
+    "forms": "Formulieren",
+    "guides": "Gidsen",
+    "legal": "Juridische Documenten",
+    "filter": {
+      "all": "Alle",
+      "all_companies": "Alle maatschappijen",
+      "all_categories": "Alle categorieën",
+      "reset": "Filters resetten",
+      "synced": "Gesynchroniseerd",
+      "no_results": "Geen documenten komen overeen met uw filters.",
+      "showing": "Weergave",
+      "of": "van",
+      "docs": "documenten",
+      "ask": "Stel een vraag over dit document",
+      "open": "Document openen",
+      "reading": "Document lezen…",
+      "placeholder": "Stel een vraag over dit document…",
+      "send_hint": "Enter om te verzenden · Shift+Enter voor nieuwe regel",
+      "assistant_name": "AI-assistent — BDTS",
+      "assistant_desc": "Stel vragen over dit verzekeringsdocument. Ik lees het document en antwoord in het Frans, Engels of Nederlands.",
+      "domains": {
+        "Home": "Woning",
+        "Mobility": "Mobiliteit",
+        "Family": "Gezin",
+        "Health": "Hospitalisatie",
+        "Savings": "Sparen & Pensioen",
+        "Business": "Onderneming",
+        "Personnel": "Personeel",
+        "Legal Protection": "Rechtsbescherming",
+        "Travel": "Reizen",
+        "Assistance": "Bijstand",
+        "Various": "Diverse",
+        "Multi-domain": "Multi-domein",
+        "Individual": "Individueel",
+        "Transport": "Transport",
+        "Loan": "Lening",
+        "Other": "Andere"
+      },
+      "categories": {
+        "cond_gen": "Alg. Voorwaarden",
+        "ipid": "IPID",
+        "kid": "KID",
+        "commercial": "Commercieel",
+        "marketing": "Marketing",
+        "legal_fiscal": "Juridisch/Fiscaal",
+        "other": "Andere"
+      }
+    }
+  },
+  "news": {
+    "title": "Nieuws",
+    "subtitle": "Blijf op de hoogte met ons laatste nieuws",
+    "read_more": "Lees meer",
+    "newsletter_title": "Blijf op de hoogte",
+    "newsletter_subtitle": "Ontvang ons laatste verzekeringsnieuws en regelgevingsupdates rechtstreeks in uw inbox.",
+    "newsletter_placeholder": "Uw e-mailadres",
+    "newsletter_cta": "Inschrijven",
+    "newsletter_thanks": "Bedankt! U bent nu ingeschreven."
+  },
+  "jobs": {
+    "title": "Arbeidsplaatsen",
+    "subtitle": "Sluit je aan bij ons team"
+  },
+  "client_portal": {
+    "title": "Klantportaal",
+    "subtitle": "Toegang tot uw persoonlijke ruimte"
+  },
+  "partners": {
+    "title": "Onze Partners",
+    "subtitle": "Leiders van de Belgische verzekeringsmarkt",
+    "section_title": "Onze vertrouwde partners",
+    "section_description": "We werken samen met de beste verzekeringsmaatschappijen van de Belgische markt om u de beste oplossingen aan te bieden.",
+    "partners_list": [
+      {
+        "name": "AG Insurance",
+        "description": "Marktleider in België, AG Insurance geeft ons toegang tot een volledig portfolio van verzekeringsproducten voor particulieren en bedrijven.",
+        "logo": "/logos/ag-insurance.svg",
+        "image": "/images/ag-insurance-banner.svg"
+      },
+      {
+        "name": "FSMA",
+        "description": "Belgische financiële regelgevingsautoriteit. BDTS is goedgekeurd en onder toezicht van de FSMA voor onze verzekeringsmakelaarsactiviteiten.",
+        "logo": "/logos/fsma.svg",
+        "image": "/images/fsma-banner.svg"
+      }
+    ],
+    "eyebrow": "ONZE PARTNERS"
+  },
+  "useful_numbers": {
+    "title": "Nutzliche Nummers",
+    "subtitle": "Neem gemakkelijk contact met ons op"
+  },
+  "declaration": {
+    "title": "Schade melden",
+    "subtitle": "Meld uw schade snel en eenvoudig",
+    "intro": "U heeft schade geleden — woning, auto, gezin of andere. Vul dit formulier in of neem rechtstreeks contact met ons op en wij behandelen uw dossier zo snel mogelijk.",
+    "field_lastname": "Achternaam",
+    "field_firstname": "Voornaam",
+    "field_email": "E-mailadres",
+    "field_phone": "Telefoon",
+    "field_type": "Type schade",
+    "field_date": "Datum van het schadegeval",
+    "field_description": "Beschrijving van de schade",
+    "type_auto": "Auto",
+    "type_habitation": "Woning",
+    "type_familie": "Gezin",
+    "type_autre": "Andere",
+    "submit": "Schade indienen",
+    "submitting": "Verzenden...",
+    "success": "Schademelding verzonden! Wij nemen binnen 24 uur contact met u op.",
+    "error": "Er is een fout opgetreden. Probeer het opnieuw of bel ons op 02 463 19 25.",
+    "contact_title": "Onmiddellijke hulp nodig?",
+    "contact_body": "Bel ons rechtstreeks voor snelle ondersteuning."
+  },
+  "quote": {
+    "title": "Offerte aanvragen",
+    "subtitle": "Vertel ons wat u nodig heeft — wij stellen een offerte op maat op",
+    "field_name": "Volledige naam",
+    "field_email": "E-mailadres",
+    "field_phone": "Telefoon",
+    "field_type": "Type verzekering",
+    "field_message": "Bericht (optioneel)",
+    "type_auto": "Auto",
+    "type_habitation": "Woning",
+    "type_familie": "Gezin",
+    "type_hospitalisation": "Ziekenhuisopname",
+    "type_epargne": "Sparen / Pensioen",
+    "type_entreprise": "Bedrijf",
+    "type_autre": "Andere",
+    "submit": "Offerte aanvragen",
+    "submitting": "Verzenden...",
+    "success": "Aanvraag verzonden! Wij stellen uw offerte op en nemen binnen 24 uur contact op.",
+    "error": "Er is een fout opgetreden. Probeer het opnieuw of neem rechtstreeks contact op.",
+    "or_title": "Of neem rechtstreeks contact op",
+    "or_appointment": "Afspraak maken"
+  },
+  "protection_client": {
+    "title": "Klantenbescherming",
+    "subtitle": "Uw rechten als BDTS-klant",
+    "fsma_title": "FSMA-registratie",
+    "fsma_body": "BDTS (BDT Sironval bvba) is een verzekeringsmakelaar goedgekeurd door en onder toezicht van de FSMA (Autoriteit voor Financiële Diensten en Markten), onder registratienummer 0436.148.994. U kunt onze status controleren in het publiek register van de FSMA.",
+    "complaints_title": "Klachtenprocedure",
+    "complaints_body": "Heeft u een klacht, neem dan eerst rechtstreeks contact op met BDTS: info@bdts.be of 02 463 19 25. Als uw klacht niet naar tevredenheid wordt opgelost, kunt u contact opnemen met de Ombudsman van de Verzekeringen.",
+    "ombudsman_title": "Ombudsman van de Verzekeringen",
+    "ombudsman_address": "de Meeûssquare 35, 1000 Brussel",
+    "ombudsman_phone": "+32 2 547 58 71",
+    "ombudsman_email": "info@ombudsman.as",
+    "links_title": "Juridische documenten",
+    "link_privacy": "Privacybeleid",
+    "link_cookies": "Cookiebeleid",
+    "link_terms": "Gebruiksvoorwaarden",
+    "link_sustainability": "Duurzaamheidsbeleid"
+  },
+  "legal": {
+    "terms_title": "Gebruiksvoorwaarden",
+    "terms_subtitle": "Voorwaarden voor het gebruik van de BDTS-website",
+    "privacy_title": "Privacybeleid",
+    "privacy_subtitle": "Hoe wij uw persoonsgegevens verzamelen en beschermen",
+    "cookies_title": "Cookiebeleid",
+    "cookies_subtitle": "Hoe wij cookies gebruiken op onze website",
+    "sustainability_title": "Duurzaamheidsbeleid",
+    "sustainability_subtitle": "Onze verbintenis voor een duurzame toekomst"
+  },
+  "journey": {
+    "deplace_title": "Ik ben onderweg",
+    "deplace_sub": "Auto, motor, fiets, mobilhome — al uw mobiliteitsverzekeringen",
+    "deplace_auto": "Autoverzekering",
+    "deplace_auto_desc": "Burgerlijke aansprakelijkheid, materiële schade en 24/7-bijstand",
+    "deplace_moto": "Motorverzekering",
+    "deplace_moto_desc": "Gespecialiseerde bescherming voor tweewielers en uitrusting",
+    "deplace_velo": "Fietsverzekering",
+    "deplace_velo_desc": "Diefstal, schade en aansprakelijkheid voor uw fiets",
+    "deplace_motorhome": "Mobilhomeverzekering",
+    "deplace_motorhome_desc": "Bescherming voor mobilhomes en caravans",
+    "epargne_title": "Ik spaar & investeer",
+    "epargne_sub": "Pensioensparen, beleggingen, groepsverzekering",
+    "epargne_pension": "Pensioensparen",
+    "epargne_pension_desc": "Bouw uw pensioenkapitaal op met fiscale voordelen",
+    "epargne_longterme": "Langetermijnsparen",
+    "epargne_longterme_desc": "Beleggingsoplossingen voor lange termijnen",
+    "epargne_groupe": "Groepsverzekering",
+    "epargne_groupe_desc": "Collectieve pensioenplannen voor bedrijven",
+    "epargne_investir": "Sparen of beleggen",
+    "epargne_investir_desc": "Spaaradvies en gediversifieerde beleggingen",
+    "protege_title": "Ik bescherm mezelf",
+    "protege_sub": "Gezondheid, gezin, ongevallen, rechtsbescherming",
+    "protege_familiale": "Gezinsverzekering",
+    "protege_familiale_desc": "Uitgebreide bescherming voor uw hele gezin",
+    "protege_hospi": "Ziekenhuisopname",
+    "protege_hospi_desc": "Dekking voor ziekenhuis- en medische kosten",
+    "protege_accidents": "Ongevallen",
+    "protege_accidents_desc": "Vergoeding persoonlijke ongevallen 24/7",
+    "protege_juridique": "Rechtsbescherming",
+    "protege_juridique_desc": "Juridisch advies en verdediging bij geschillen",
+    "achete_title": "Kopen, huren of renoveren",
+    "achete_sub": "Brand, diefstal, verhuurder-huurder",
+    "achete_incendie": "Brandverzekering",
+    "achete_incendie_desc": "Bescherming tegen brand, rook en aanverwante schade",
+    "achete_vol": "Diefstalverzekering",
+    "achete_vol_desc": "Dekking bij inbraak en poging tot diefstal",
+    "achete_bailleur": "Verhuurder-huurder",
+    "achete_bailleur_desc": "Rechten en dekking voor verhuurders en huurders",
+    "achete_habitation": "Woonverzekering",
+    "achete_habitation_desc": "Overzicht van al onze woonverzekeringen",
+    "voyage_title": "Ik reis",
+    "voyage_sub": "Reisbijstand, bescherming in het buitenland",
+    "voyage_assurance": "Reisverzekering",
+    "voyage_assurance_desc": "Medische bijstand, annulering en bagage in het buitenland",
+    "voyage_deces": "Overlijden en invaliditeit",
+    "voyage_deces_desc": "Financiële bescherming voor uw naasten",
+    "voyage_contact": "Advies vragen",
+    "voyage_contact_desc": "Spreek met een expert om de juiste dekking te kiezen",
+    "entrepreneur_title": "Ik ben ondernemer",
+    "entrepreneur_sub": "Bedrijf, personeel, inkomen — al uw professionele verzekeringen",
+    "entrepreneur_vehicules": "Bedrijfsvoertuigen",
+    "entrepreneur_vehicules_desc": "Bescherming voor uw wagenpark",
+    "entrepreneur_batiments": "Gebouwen",
+    "entrepreneur_batiments_desc": "Verzekering voor professionele ruimtes en installaties",
+    "entrepreneur_responsabilite": "Aansprakelijkheid",
+    "entrepreneur_responsabilite_desc": "Professionele aansprakelijkheidsdekking voor uw activiteit",
+    "entrepreneur_personnel": "Personeel",
+    "entrepreneur_personnel_desc": "Arbeidsongevallendekking en werknemersbescherming",
+    "entrepreneur_revenu": "Gegarandeerd inkomen",
+    "entrepreneur_revenu_desc": "Inkomensbescherming bij arbeidsongeschiktheid"
+  },
+  "announcement": {
+    "text": "AG Insurance Partner · FSMA Gereglementeerd · 02 463 19 25 · Laken, Brussel · Gratis consultatie"
+  },
+  "eyebrows": {
+    "paths": "ONZE KLANTEN",
+    "why": "WAAROM BDTS",
+    "testimonials": "KLANTBEOORDELINGEN",
+    "cta": "GRATIS CONSULTATIE",
+    "process": "ONS PROCES",
+    "partners": "ONZE PARTNERS",
+    "news": "LAATSTE NIEUWS",
+    "individuals": "PARTICULIEREN",
+    "businesses": "PROFESSIONALS",
+    "growing": "GROEIENDE BEDRIJVEN",
+    "coverage": "UW DEKKING",
+    "services": "ONZE DIENSTEN"
+  }
+}
