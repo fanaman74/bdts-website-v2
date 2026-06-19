@@ -8,90 +8,58 @@ export function Hero() {
   const locale = useLocale();
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center overflow-hidden bg-navy-dark">
-      {/* Video background */}
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        poster="https://images.pexels.com/videos/18937211/atomium-belgium-drone-drone-flying-18937211.jpeg"
-        className="absolute inset-0 w-full h-full object-cover"
-      >
-        <source
-          src="https://videos.pexels.com/video-files/18937211/18937211-uhd_2560_1440_25fps.mp4"
-          type="video/mp4"
-        />
-      </video>
+    <section className="relative min-h-screen flex items-center overflow-hidden">
+      {/* Background image */}
+      <Image
+        src="https://images.pexels.com/photos/1732414/pexels-photo-1732414.jpeg?auto=compress&cs=tinysrgb&w=1920"
+        alt="Façade d'un hôtel de maître bruxellois en lumière dorée"
+        fill
+        priority
+        className="object-cover"
+      />
+      {/* Gradient overlay — stronger on left where text lives */}
+      <div className="absolute inset-0 bg-gradient-to-r from-navy-dark/90 via-navy-dark/65 to-navy-dark/20" />
 
-      {/* Dark gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-navy-dark/80 via-navy-dark/70 to-navy-dark/90" />
-
-      {/* Main content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-28 pb-16 w-full">
+      {/* Content */}
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 w-full">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          className="max-w-2xl mb-16"
+          transition={{ duration: 0.8 }}
+          className="max-w-2xl"
         >
           {/* Eyebrow */}
           <div className="flex items-center gap-3 mb-6">
             <span className="text-gold text-[10px] font-bold tracking-[0.2em] uppercase">
               {t("eyebrow")}
             </span>
-            <span className="block w-8 h-[1.5px] bg-gold" />
+            <span className="block w-8 h-px bg-gold" />
           </div>
 
           <h1 className="font-[family-name:var(--font-heading)] font-black text-5xl sm:text-6xl lg:text-7xl text-white leading-[1.05] tracking-tight mb-6">
             {t("headline")}
           </h1>
 
-          <p className="text-white/70 text-lg sm:text-xl leading-relaxed mb-10">
+          <p className="text-white/70 text-lg leading-relaxed mb-10 max-w-xl">
             {t("subheading")}
           </p>
 
-          {/* Pill CTAs */}
-          <div className="flex flex-col sm:flex-row gap-4 mb-12">
+          <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
             <motion.a
               href={`/${locale}/appointment`}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-gold text-navy-dark font-bold text-sm rounded-full hover:bg-gold-light transition-colors"
+              className="inline-flex items-center gap-2 px-7 py-3.5 bg-amber-400 text-navy-dark font-bold text-sm rounded-full hover:bg-amber-500 transition-colors"
             >
               {t("cta_primary")} →
             </motion.a>
             <motion.a
-              href={`/${locale}/je-me-protege`}
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 border-2 border-white/50 text-white font-semibold text-sm rounded-full hover:border-white transition-colors"
+              href="#expertise"
+              whileHover={{ x: 4 }}
+              className="inline-flex items-center gap-2 text-white/80 hover:text-white font-semibold text-sm transition-all"
             >
-              {t("cta_secondary")}
+              {t("cta_secondary")} →
             </motion.a>
-          </div>
-
-          {/* Partner logos */}
-          <div className="flex flex-wrap items-center gap-6">
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
-              <Image
-                src="/images/ag-insurance-logo.svg"
-                alt="AG Insurance"
-                width={80}
-                height={36}
-                className="h-7 w-auto brightness-0 invert opacity-80"
-              />
-            </div>
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg px-4 py-2">
-              <Image
-                src="/images/fsma-logo.svg"
-                alt="FSMA"
-                width={64}
-                height={36}
-                className="h-7 w-auto opacity-80"
-              />
-              <span className="text-white/70 text-xs font-medium">Regulated</span>
-            </div>
           </div>
         </motion.div>
       </div>
