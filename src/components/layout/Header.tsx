@@ -106,11 +106,7 @@ export function Header() {
             {/* Desktop nav */}
             <nav className="hidden lg:flex items-center gap-8">
               {/* Particulier Dropdown */}
-              <div
-                className="relative group"
-                onMouseEnter={() => setOpenDropdown("particulier")}
-                onMouseLeave={() => setOpenDropdown(null)}
-              >
+              <div className="relative group">
                 <button className="text-sm font-medium text-dark-gray hover:text-gold transition-colors flex items-center gap-1.5 pb-0.5 border-b-2 border-transparent hover:border-gold">
                   {t("particulier")}
                   <ChevronDown size={16} className="group-hover:rotate-180 transition-transform" />
@@ -136,11 +132,7 @@ export function Header() {
               </div>
 
               {/* Professionnel Dropdown */}
-              <div
-                className="relative group"
-                onMouseEnter={() => setOpenDropdown("professionnel")}
-                onMouseLeave={() => setOpenDropdown(null)}
-              >
+              <div className="relative group">
                 <button className="text-sm font-medium text-dark-gray hover:text-gold transition-colors flex items-center gap-1.5 pb-0.5 border-b-2 border-transparent hover:border-gold">
                   {t("professionnel")}
                   <ChevronDown size={16} className="group-hover:rotate-180 transition-transform" />
