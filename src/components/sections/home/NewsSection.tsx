@@ -1,5 +1,5 @@
 "use client";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { articles } from "@/components/sections/news/articles";
 import Image from "next/image";
@@ -15,6 +15,7 @@ function formatDate(dateStr: string, locale: string): string {
 
 export function NewsSection() {
   const locale = useLocale() as "fr" | "en" | "nl";
+  const t = useTranslations("home");
   const recent = [...articles]
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, 3);
@@ -25,13 +26,13 @@ export function NewsSection() {
         {/* Header */}
         <div className="flex items-baseline justify-between mb-12">
           <h2 className="font-[family-name:var(--font-heading)] font-black text-3xl sm:text-4xl text-navy-dark tracking-tight">
-            Dépêches &amp; Analyses
+            {t("news.heading")}
           </h2>
           <a
             href={`/${locale}/news`}
             className="text-sm font-semibold text-gold hover:text-gold-dark transition-colors hidden sm:inline-flex items-center gap-1"
           >
-            Tout lire →
+            {t("news.read_all")}
           </a>
         </div>
 
@@ -74,7 +75,7 @@ export function NewsSection() {
                   href={`/${locale}/news`}
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-dark hover:text-gold transition-colors"
                 >
-                  Lire la suite →
+                  {t("news.read_more")}
                 </a>
               </div>
             </motion.article>
@@ -84,7 +85,7 @@ export function NewsSection() {
         {/* Mobile "tout lire" */}
         <div className="mt-8 sm:hidden text-center">
           <a href={`/${locale}/news`} className="text-sm font-semibold text-gold hover:text-gold-dark transition-colors">
-            Tout lire →
+            {t("news.read_all")}
           </a>
         </div>
       </div>

@@ -75,7 +75,12 @@
     "tagline": "Votre expert en assurances à Bruxelles",
     "address": "Laeken, Bruxelles, Belgique",
     "hours": "Lun–Ven 8h30–12h30 / 13h30–17h00",
-    "rights": "Tous droits réservés"
+    "rights": "Tous droits réservés",
+    "legal_client_protection": "Protection du client",
+    "legal_privacy": "Confidentialité",
+    "legal_terms": "Conditions d'utilisation",
+    "legal_cookies": "Cookies",
+    "legal_sustainability": "Durabilité"
   },
   "contact": {
     "title": "Contactez-nous",
@@ -2876,5 +2881,44 @@
     "growing": "EN CROISSANCE",
     "coverage": "VOTRE COUVERTURE",
     "services": "NOS SERVICES"
+  },
+  "home": {
+    "service_pillars": {
+      "mobility_label": "Mobilité",
+      "mobility_sub": "Voiture, moto, vélo",
+      "savings_label": "Épargne",
+      "savings_sub": "Pension, investissement",
+      "protection_label": "Protection",
+      "protection_sub": "Santé, famille",
+      "building_label": "Bâtiment",
+      "building_sub": "Incendie, vol",
+      "travel_label": "Voyage",
+      "travel_sub": "Assistance voyage",
+      "business_label": "Entreprise",
+      "business_sub": "Employés, locaux"
+    },
+    "campaigns": {
+      "summer_badge": "Campagne Été",
+      "summer_heading": "Sérénité en déplacement : votre été sans compromis",
+      "summer_body": "Les valises bouclées ? Comptez sur nous pour vos aventures estivales. Découvrez nos extensions de garantie voyage.",
+      "summer_cta": "Explorer le pack voyage",
+      "invest_badge": "Investissement",
+      "invest_heading": "AG Invest+ : réveillez votre épargne",
+      "invest_body": "Un placement à échéance ou un montant à investir ? L'assurance-vie branche 21 qui combine stabilité et rendement.",
+      "invest_cta": "En savoir plus",
+      "business_badge": "Entreprises",
+      "business_heading": "Regrouper vos assurances pros chez AG",
+      "business_body": "Avec Modulis, centralisez tout dans un seul dossier et profitez d'avantages exclusifs réservés aux PME belges.",
+      "business_cta": "Consulter l'offre",
+      "heritage_badge": "Patrimoine",
+      "heritage_heading": "Assurer le futur de vos proches",
+      "heritage_body": "Solutions prévoyance et succession adaptées à la législation belge actuelle.",
+      "heritage_cta": "Prendre rendez-vous"
+    },
+    "news": {
+      "heading": "Dépêches & Analyses",
+      "read_all": "Tout lire →",
+      "read_more": "Lire la suite →"
+    }
   }
 }

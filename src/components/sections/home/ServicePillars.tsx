@@ -1,49 +1,50 @@
 "use client";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Car, PiggyBank, Shield, Home, Plane, Building2 } from "lucide-react";
 import { motion } from "framer-motion";
 
-const pillars = [
-  {
-    icon: Car,
-    label: "Mobilité",
-    sub: "Voiture, moto, vélo",
-    href: (locale: string) => `/${locale}/particuliers/mobilite`,
-  },
-  {
-    icon: PiggyBank,
-    label: "Épargne",
-    sub: "Pension, investissement",
-    href: (locale: string) => `/${locale}/particuliers/epargner`,
-  },
-  {
-    icon: Shield,
-    label: "Protection",
-    sub: "Santé, famille",
-    href: (locale: string) => `/${locale}/particuliers/famille`,
-  },
-  {
-    icon: Home,
-    label: "Bâtiment",
-    sub: "Incendie, vol",
-    href: (locale: string) => `/${locale}/particuliers/habitation`,
-  },
-  {
-    icon: Plane,
-    label: "Voyage",
-    sub: "Assistance voyage",
-    href: (locale: string) => `/${locale}/particuliers/famille/voyage`,
-  },
-  {
-    icon: Building2,
-    label: "Entreprise",
-    sub: "Employés, locaux",
-    href: (locale: string) => `/${locale}/professionnels/entreprise`,
-  },
-];
-
 export function ServicePillars() {
   const locale = useLocale();
+  const t = useTranslations("home");
+
+  const pillars = [
+    {
+      icon: Car,
+      label: t("service_pillars.mobility_label"),
+      sub: t("service_pillars.mobility_sub"),
+      href: `/${locale}/particuliers/mobilite`,
+    },
+    {
+      icon: PiggyBank,
+      label: t("service_pillars.savings_label"),
+      sub: t("service_pillars.savings_sub"),
+      href: `/${locale}/particuliers/epargner`,
+    },
+    {
+      icon: Shield,
+      label: t("service_pillars.protection_label"),
+      sub: t("service_pillars.protection_sub"),
+      href: `/${locale}/particuliers/famille`,
+    },
+    {
+      icon: Home,
+      label: t("service_pillars.building_label"),
+      sub: t("service_pillars.building_sub"),
+      href: `/${locale}/particuliers/habitation`,
+    },
+    {
+      icon: Plane,
+      label: t("service_pillars.travel_label"),
+      sub: t("service_pillars.travel_sub"),
+      href: `/${locale}/particuliers/famille/voyage`,
+    },
+    {
+      icon: Building2,
+      label: t("service_pillars.business_label"),
+      sub: t("service_pillars.business_sub"),
+      href: `/${locale}/professionnels/entreprise`,
+    },
+  ];
 
   return (
     <section id="expertise" className="bg-off-white py-12 sm:py-16">
@@ -54,7 +55,7 @@ export function ServicePillars() {
             return (
               <motion.a
                 key={pillar.label}
-                href={pillar.href(locale)}
+                href={pillar.href}
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

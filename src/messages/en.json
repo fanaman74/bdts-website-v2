@@ -75,7 +75,12 @@
     "tagline": "Your Brussels insurance expert",
     "address": "Laeken, Brussels, Belgium",
     "hours": "Mon–Fri 8:30–12:30 / 13:30–17:00",
-    "rights": "All rights reserved"
+    "rights": "All rights reserved",
+    "legal_client_protection": "Client protection",
+    "legal_privacy": "Privacy",
+    "legal_terms": "Terms of use",
+    "legal_cookies": "Cookies",
+    "legal_sustainability": "Sustainability"
   },
   "contact": {
     "title": "Contact Us",
@@ -2876,5 +2881,44 @@
     "growing": "GROWING COMPANIES",
     "coverage": "YOUR COVERAGE",
     "services": "OUR SERVICES"
+  },
+  "home": {
+    "service_pillars": {
+      "mobility_label": "Mobility",
+      "mobility_sub": "Car, motorbike, bicycle",
+      "savings_label": "Savings",
+      "savings_sub": "Pension, investment",
+      "protection_label": "Protection",
+      "protection_sub": "Health, family",
+      "building_label": "Property",
+      "building_sub": "Fire, theft",
+      "travel_label": "Travel",
+      "travel_sub": "Travel assistance",
+      "business_label": "Business",
+      "business_sub": "Employees, premises"
+    },
+    "campaigns": {
+      "summer_badge": "Summer Campaign",
+      "summer_heading": "Peace of mind on the road: your summer without compromise",
+      "summer_body": "Bags packed? Count on us for your summer adventures. Discover our extended travel cover options.",
+      "summer_cta": "Explore the travel pack",
+      "invest_badge": "Investment",
+      "invest_heading": "AG Invest+: wake up your savings",
+      "invest_body": "A term investment or a lump sum to invest? Branch 21 life insurance combining stability and returns.",
+      "invest_cta": "Find out more",
+      "business_badge": "Business",
+      "business_heading": "Consolidate your professional insurance with AG",
+      "business_body": "With Modulis, centralise all your professional policies in one file and benefit from exclusive advantages for Belgian SMEs.",
+      "business_cta": "View the offer",
+      "heritage_badge": "Estate",
+      "heritage_heading": "Securing the future of your loved ones",
+      "heritage_body": "Succession and inheritance solutions tailored to current Belgian legislation.",
+      "heritage_cta": "Book an appointment"
+    },
+    "news": {
+      "heading": "Dispatches & Analysis",
+      "read_all": "Read all →",
+      "read_more": "Read more →"
+    }
   }
 }

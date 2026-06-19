@@ -75,7 +75,12 @@
     "tagline": "Uw verzekeringsexpert in Brussel",
     "address": "Laken, Brussel, België",
     "hours": "Ma–Vr 8:30–12:30 / 13:30–17:00",
-    "rights": "Alle rechten voorbehouden"
+    "rights": "Alle rechten voorbehouden",
+    "legal_client_protection": "Klantenbescherming",
+    "legal_privacy": "Privacy",
+    "legal_terms": "Gebruiksvoorwaarden",
+    "legal_cookies": "Cookies",
+    "legal_sustainability": "Duurzaamheid"
   },
   "contact": {
     "title": "Contacteer ons",
@@ -2923,5 +2928,44 @@
     "growing": "GROEIENDE BEDRIJVEN",
     "coverage": "UW DEKKING",
     "services": "ONZE DIENSTEN"
+  },
+  "home": {
+    "service_pillars": {
+      "mobility_label": "Mobiliteit",
+      "mobility_sub": "Auto, motor, fiets",
+      "savings_label": "Sparen",
+      "savings_sub": "Pensioen, belegging",
+      "protection_label": "Bescherming",
+      "protection_sub": "Gezondheid, gezin",
+      "building_label": "Gebouw",
+      "building_sub": "Brand, diefstal",
+      "travel_label": "Reizen",
+      "travel_sub": "Reisbijstand",
+      "business_label": "Onderneming",
+      "business_sub": "Medewerkers, lokalen"
+    },
+    "campaigns": {
+      "summer_badge": "Zomercampagne",
+      "summer_heading": "Zorgeloos onderweg: uw zomer zonder compromis",
+      "summer_body": "Koffers gepakt? Reken op ons voor uw zomeravonturen. Ontdek onze uitgebreide reisgaranties.",
+      "summer_cta": "Ontdek het reispakket",
+      "invest_badge": "Belegging",
+      "invest_heading": "AG Invest+: wek uw spaargeld",
+      "invest_body": "Een termijnbelegging of een bedrag om te investeren? Tak 21 levensverzekering die stabiliteit en rendement combineert.",
+      "invest_cta": "Meer informatie",
+      "business_badge": "Ondernemingen",
+      "business_heading": "Bundel uw professionele verzekeringen bij AG",
+      "business_body": "Met Modulis centraliseert u alles in één dossier en profiteert u van exclusieve voordelen voor Belgische kmo's.",
+      "business_cta": "Bekijk het aanbod",
+      "heritage_badge": "Vermogen",
+      "heritage_heading": "De toekomst van uw dierbaren veiligstellen",
+      "heritage_body": "Successie- en planningsoplossingen afgestemd op de huidige Belgische wetgeving.",
+      "heritage_cta": "Afspraak maken"
+    },
+    "news": {
+      "heading": "Berichten & Analyses",
+      "read_all": "Alles lezen →",
+      "read_more": "Meer lezen →"
+    }
   }
 }

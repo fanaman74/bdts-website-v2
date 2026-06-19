@@ -1,41 +1,42 @@
 "use client";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
 export function CampaignCards() {
   const locale = useLocale();
+  const t = useTranslations("home");
 
   const cards = [
     {
-      badge: "Campagne Été",
-      heading: "Sérénité en déplacement : votre été sans compromis",
-      body: "Les valises bouclées ? Comptez sur nous pour vos aventures estivales. Découvrez nos extensions de garantie voyage.",
-      cta: "Explorer le pack voyage",
+      badge: t("campaigns.summer_badge"),
+      heading: t("campaigns.summer_heading"),
+      body: t("campaigns.summer_body"),
+      cta: t("campaigns.summer_cta"),
       href: `/${locale}/particuliers/famille/voyage`,
       image: "https://images.pexels.com/photos/1004409/pexels-photo-1004409.jpeg?auto=compress&cs=tinysrgb&w=800",
     },
     {
-      badge: "Investissement",
-      heading: "AG Invest+ : réveillez votre épargne",
-      body: "Un placement à échéance ou un montant à investir ? L'assurance-vie branche 21 qui combine stabilité et rendement.",
-      cta: "En savoir plus",
+      badge: t("campaigns.invest_badge"),
+      heading: t("campaigns.invest_heading"),
+      body: t("campaigns.invest_body"),
+      cta: t("campaigns.invest_cta"),
       href: `/${locale}/particuliers/epargner`,
       image: "https://images.pexels.com/photos/4386442/pexels-photo-4386442.jpeg?auto=compress&cs=tinysrgb&w=800",
     },
     {
-      badge: "Entreprises",
-      heading: "Regrouper vos assurances pros chez AG",
-      body: "Avec Modulis, centralisez tout dans un seul dossier et profitez d'avantages exclusifs réservés aux PME belges.",
-      cta: "Consulter l'offre",
+      badge: t("campaigns.business_badge"),
+      heading: t("campaigns.business_heading"),
+      body: t("campaigns.business_body"),
+      cta: t("campaigns.business_cta"),
       href: `/${locale}/professionnels/entreprise`,
       image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
     },
     {
-      badge: "Patrimoine",
-      heading: "Assurer le futur de vos proches",
-      body: "Solutions prévoyance et succession adaptées à la législation belge actuelle.",
-      cta: "Prendre rendez-vous",
+      badge: t("campaigns.heritage_badge"),
+      heading: t("campaigns.heritage_heading"),
+      body: t("campaigns.heritage_body"),
+      cta: t("campaigns.heritage_cta"),
       href: `/${locale}/appointment`,
       image: "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
     },

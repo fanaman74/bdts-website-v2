@@ -77,11 +77,11 @@ export function Footer() {
         <div className="mt-12 pt-6 border-t border-white/10">
           <div className="flex flex-wrap gap-x-6 gap-y-2 mb-4">
             {[
-              { label: "Protection du client", href: `/${locale}/protection-du-client` },
-              { label: "Confidentialité", href: `/${locale}/politique-de-confidentialite` },
-              { label: "Conditions d'utilisation", href: `/${locale}/conditions-generales-dutilisation` },
-              { label: "Cookies", href: `/${locale}/politique-en-matiere-de-cookies` },
-              { label: "Durabilité", href: `/${locale}/politique-en-matiere-de-durabilite` },
+              { label: t("legal_client_protection"), href: `/${locale}/protection-du-client` },
+              { label: t("legal_privacy"), href: `/${locale}/politique-de-confidentialite` },
+              { label: t("legal_terms"), href: `/${locale}/conditions-generales-dutilisation` },
+              { label: t("legal_cookies"), href: `/${locale}/politique-en-matiere-de-cookies` },
+              { label: t("legal_sustainability"), href: `/${locale}/politique-en-matiere-de-durabilite` },
             ].map((link) => (
               <a key={link.href} href={link.href} className="text-white/40 hover:text-white/70 text-xs transition-colors">
                 {link.label}
