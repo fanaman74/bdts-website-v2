@@ -123,7 +123,7 @@ window.addEventListener('load', function() {
       <body className="min-h-screen flex flex-col antialiased">
         <NextIntlClientProvider messages={messages}>
           <Header />
-          <main className="flex-1 pt-[99px] sm:pt-[115px]">{children}</main>
+          <main className="flex-1 pt-16 sm:pt-20">{children}</main>
           <Footer />
         </NextIntlClientProvider>
       </body>
