@@ -1,17 +1,15 @@
 import { Hero } from "@/components/sections/home/Hero";
-import { ThreePaths } from "@/components/sections/home/ThreePaths";
-import { WhyBDTS } from "@/components/sections/home/WhyBDTS";
-import { Testimonials } from "@/components/sections/home/Testimonials";
-import { HomeCTA } from "@/components/sections/home/HomeCTA";
+import { ServicePillars } from "@/components/sections/home/ServicePillars";
+import { CampaignCards } from "@/components/sections/home/CampaignCards";
+import { NewsSection } from "@/components/sections/home/NewsSection";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <ThreePaths />
-      <WhyBDTS />
-      <Testimonials />
-      <HomeCTA />
+      <ServicePillars />
+      <CampaignCards />
+      <NewsSection />
     </>
   );
 }
