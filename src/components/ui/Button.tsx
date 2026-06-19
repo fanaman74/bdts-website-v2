@@ -2,18 +2,19 @@ import { cn } from "@/lib/utils";
 import { ButtonHTMLAttributes } from "react";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary" | "outline" | "ghost";
+  variant?: "primary" | "secondary" | "outline" | "ghost" | "arrow";
   size?: "sm" | "md" | "lg";
   href?: string;
 }
 
 export function Button({ variant = "primary", size = "md", href, className, children, ...props }: ButtonProps) {
-  const base = "inline-flex items-center justify-center font-semibold tracking-wide transition-all duration-200 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-gold";
+  const base = "inline-flex items-center justify-center font-semibold tracking-wide transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold";
   const variants = {
-    primary: "bg-gold text-navy-dark hover:bg-gold-light shadow-sm",
-    secondary: "bg-navy text-white hover:bg-navy-light shadow-sm",
-    outline: "border-2 border-gold text-gold hover:bg-gold hover:text-navy-dark",
-    ghost: "text-navy hover:text-gold hover:bg-gold-pale",
+    primary: "bg-amber-400 text-navy-dark hover:bg-amber-500 rounded-full shadow-sm",
+    secondary: "bg-navy text-white hover:bg-navy-light rounded-full shadow-sm",
+    outline: "border border-navy/30 text-navy hover:border-navy hover:bg-navy hover:text-white rounded-full",
+    ghost: "text-navy hover:text-gold hover:bg-gold-pale rounded-md",
+    arrow: "text-navy-dark hover:text-gold gap-1.5",
   };
   const sizes = {
     sm: "px-4 py-2 text-sm",
@@ -21,7 +22,13 @@ export function Button({ variant = "primary", size = "md", href, className, chil
     lg: "px-8 py-4 text-base",
   };
 
-  const classes = cn(base, variants[variant], sizes[size], className);
+  const classes = cn(
+    base,
+    variants[variant],
+    variant !== "arrow" && sizes[size],
+    variant === "arrow" && "text-sm",
+    className
+  );
 
   if (href) {
     return <a href={href} className={classes}>{children}</a>;
